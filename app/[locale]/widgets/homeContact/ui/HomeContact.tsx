@@ -6,7 +6,7 @@ import styles from './HomeContact.module.scss';
 export async function HomeContact() {
   const t = await getTranslations('home.contact');
   return <section className={styles.section} id="contact" aria-labelledby="home-contact-title">
-    <div><p className={styles.eyebrow}>{t('eyebrow')}</p><h2 id="home-contact-title">{t('titleOne')}<em>{t('titleTwo')}</em></h2></div>
+    <div><p className={styles.eyebrow}>{t('eyebrow')}</p><h2 id="home-contact-title">{t('titleOne')}{' '}<em>{t('titleTwo')}</em></h2></div>
     <div className={styles.copy}><p>{t('body')}</p><ContactDetails className={styles.contacts} /><span>{t('format')}</span></div>
   </section>;
 }

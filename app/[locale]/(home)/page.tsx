@@ -30,7 +30,7 @@ export default async function HomePage({params}: Props) {
     <JsonLd data={buildWebsiteJsonLd(locale, t('metaDescription'))} />
     <main id="main" data-home-page="true">
       <section className={styles.portal} aria-labelledby="home-title"><HomeIntro /><HomeDirections /></section>
-      <div className={styles.interlude} aria-hidden="true"><span>NATURE</span><span>✳</span><span>FEELING</span><span>✳</span><span>YOU</span></div>
+      <div className={styles.interlude} aria-hidden="true" translate="no"><span>NATURE</span><span>✳</span><span>FEELING</span><span>✳</span><span>YOU</span></div>
       <HomeAbout />
       <HomeContact />
     </main>

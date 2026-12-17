@@ -54,8 +54,8 @@ export function SiteHeader() {
     <header className={styles.header} ref={headerRef} data-site-header="true" data-header-section={section}>
       <Link className={styles.brand} href="/" aria-label={t('brandLabel')} onClick={closeMenu}>
         {/* Заглушку заменим изображением логотипа, когда оно будет готово. */}
-        <span className={styles.logoPlaceholder} aria-hidden="true">IV</span>
-        <span className={styles.brandName}>{t('brandName')}<small>{t('brandCaption')}</small></span>
+        <span className={styles.logoPlaceholder} aria-hidden="true" translate="no">IV</span>
+        <span className={styles.brandName} translate="no">{t('brandName')}<small>{t('brandCaption')}</small></span>
       </Link>
 
       <nav className={styles.desktopNav} aria-label={t('mainNavigation')} data-header-navigation="desktop">

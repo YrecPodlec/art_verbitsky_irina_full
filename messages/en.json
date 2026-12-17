@@ -16,16 +16,16 @@
       "closeMenu": "Close menu"
     },
     "intro": {
-      "eyebrow": "THE PERSONAL WORLD OF IRINA VERBITSKY",
+      "eyebrow": "SPACES & ART · IRINA VERBITSKY",
       "titleOne": "The art of",
       "titleTwo": "feeling",
       "titleThree": "at home.",
-      "description": "Through space, colour and form. I create things that become part of your life — and feel truly yours.",
+      "description": "Working with space, colour and form — creating interiors and visual works that become a natural part of your life.",
       "choose": "Find your direction",
       "portraitAlt": "Irina Verbitsky",
       "portraitCopy": "Different facets of creativity.\nOne attentive perspective.",
       "meet": "Let’s get acquainted",
-      "closing": "DIFFERENT FACETS. ONE ATTENTIVE PERSPECTIVE."
+      "closing": "INTERIOR. ART. INDIVIDUALITY."
     },
     "directions": {
       "heading": "CHOOSE WHERE WE BEGIN",
@@ -47,10 +47,10 @@
           "tag": "COLOUR. FORM. FEELING.",
           "kicker": "BEYOND WHAT WORDS CAN SAY",
           "title": "Art",
-          "description": "Images that begin a personal conversation.",
+          "description": "Artworks and imagery that speak directly to you.",
           "action": "Explore this direction",
           "imageAlt": "An abstract composition in terracotta, sand and olive tones — a visual study for the art section",
-          "note": "The image for the Art section is a visual study for review."
+          "note": "The Art section is currently in preparation."
         }
       }
     },
@@ -58,23 +58,23 @@
       "eyebrow": "A FEW WORDS ABOUT ME",
       "titleOne": "At the centre —",
       "titleTwo": "a person.",
-      "lead": "For me, creativity begins not with a beautiful image, but with paying attention.",
-      "body": "To the way you live. To what you notice. To what helps you feel like yourself. Interiors and art are different ways of speaking about the same things: the personal, the familiar and the real.",
-      "note": "This introduction is draft copy for the prototype. Irina’s own story will appear here.",
+      "lead": "For me, design and art begin not with a pretty image, but with genuine attention to the person.",
+      "body": "It matters how you live, what you notice around you and what helps you feel truly yourself. Interiors and art are different ways of speaking about the same things: the personal, the warm and the real.",
+      "note": "Working on residential and commercial projects worldwide.",
       "action": "Let’s talk"
     },
     "contact": {
       "eyebrow": "THE BEGINNING OF A GOOD STORY",
       "titleOne": "What speaks",
       "titleTwo": "to you?",
-      "body": "Tell me about your idea. A space, an artwork, or simply a feeling — that’s a good place to start.",
+      "body": "Tell me about your idea — a future interior, an artwork, or simply a feeling. That’s a great place to start.",
       "format": "A personal letter. An unhurried conversation."
     },
     "artPreview": {
       "title": "Another language of feeling.",
-      "description": "This will become a dedicated section for Irina’s work. For now, it is a visual study: original artworks, descriptions and a distinct design will be added after review.",
+      "description": "A dedicated section for Irina Verbitsky’s original artworks will open here soon. The collection is currently being prepared for publication.",
       "imageAlt": "Visual study for the Art section",
-      "note": "The image for the Art section is a visual study for review.",
+      "note": "The Art section is currently in preparation.",
       "action": "Discuss an idea",
       "back": "← Back to home"
     }
@@ -162,7 +162,7 @@
       "area": "Area",
       "year": "Project year"
     },
-    "storyPlaceholder": "The full project story will appear here: from the first conversation and initial idea to the decisions that shaped the space.",
+    "storyPlaceholder": "The detailed story of this project is being expanded — below are the key visualizations and design solutions.",
     "materialsPending": "This section is ready. Materials will appear once added to the project, without changing the page structure.",
     "notFoundTitle": "Project not found",
     "notFoundDescription": "The link may have changed, or this project has not been published yet. Explore other stories in the gallery.",
@@ -172,21 +172,21 @@
     "sections": {
       "request": {
         "title": "The brief and the story",
-        "body": "A future account of the project, the client's wishes and everyday life in the space."
+        "body": "The project brief, the clients’ wishes and everyday life in the space."
       },
       "before": {
         "title": "The starting point",
-        "body": "This section will present the original space, its defining features and the constraints that shaped the work.",
+        "body": "The original space, its architectural features and the starting conditions of the project.",
         "empty": "Before the story began"
       },
       "layout": {
         "title": "The spatial plan",
-        "body": "A place to explain the layout: connections between rooms, movement through the space and functional zones.",
+        "body": "The spatial layout: room connections, circulation flow and functional zoning.",
         "empty": "The plan is on its way"
       },
       "concept": {
         "title": "Concept and decisions",
-        "body": "Materials, colour, light and objects. Here we will explain how individual decisions come together as one interior.",
+        "body": "Materials, colour, light and furnishings — how individual choices come together into one cohesive interior.",
         "empty": "The concept in detail"
       },
       "visuals": {
@@ -196,12 +196,12 @@
       },
       "documents": {
         "title": "Working drawings",
-        "body": "Drawings, elevations, junctions and details that help turn an idea into a built space will appear here.",
+        "body": "Working drawings, wall elevations, junctions and technical details for accurate implementation.",
         "empty": "A place for the drawings"
       },
       "result": {
         "title": "Realization and outcome",
-        "body": "This section is reserved for photographs of the completed interior and the story of the outcome. Visualizations do not replace photographs of the finished work.",
+        "body": "Photographs of the completed interior and the final outcome of the project.",
         "empty": "The story continues"
       }
     },
@@ -245,11 +245,25 @@
       "featured": "Include in featured projects",
       "coverMediaId": "Cover image"
     },
-    "statuses": {"draft": "Draft", "published": "Published"},
+    "statuses": {
+      "draft": "Draft",
+      "published": "Published"
+    },
     "mediaTitle": "Project images",
-    "mediaHint": "Paste an existing file URL. Enter the actual dimensions in pixels and the alt translation key. This form does not upload files. Publishing requires a cover and translations in both locales.",
-    "mediaFields": {"contentKey": "Caption key in media, e.g. cover", "category": "Image category", "url": "Image URL or /projects/... path", "width": "File width, px", "height": "File height, px"},
-    "mediaCategories": {"visualization": "Visualization", "drawing": "Drawing", "concept": "Concept", "photo": "Photo"},
+    "mediaHint": "Paste an existing file URL. Enter the actual dimensions in pixels and the alt translation key. This form does not upload files. Publishing requires a cover and translations in all locales.",
+    "mediaFields": {
+      "contentKey": "Caption key in media, e.g. cover",
+      "category": "Image category",
+      "url": "Image URL or /projects/... path",
+      "width": "File width, px",
+      "height": "File height, px"
+    },
+    "mediaCategories": {
+      "visualization": "Visualization",
+      "drawing": "Drawing",
+      "concept": "Concept",
+      "photo": "Photo"
+    },
     "image": "Image",
     "addImage": "Add image fields",
     "removeImage": "Remove image from form",
@@ -277,7 +291,7 @@
     "eyebrow": "SERVICES & PRICING",
     "sectionIndex": "02 / YOUR SCALE",
     "title": "From the first sketch<br></br><accent>to a world of your own.</accent>",
-    "description": "Choose the level of detail.<br></br>We will help you understand<br></br>what your space needs.",
+    "description": "Choose the format that fits your project —<br></br>I will help you define what<br></br>your space truly needs.",
     "price": "By agreement",
     "unit": "priced in €/m²",
     "remote": "Remote collaboration. Site visits and on-site support are agreed separately.",
@@ -368,7 +382,7 @@
       "eyebrow": "A PERSONAL APPROACH",
       "title": "An interior that<br></br>begins <accent>with you.</accent>",
       "description": "Therapeutic design builds on Premium Plus with an exploration of your needs, habits and sensory preferences. Light, materials and daily routines come together in a personal space of comfort.",
-      "note": "No claims of medical or therapeutic effects.",
+      "note": "A design approach to spatial well-being, not a medical service.",
       "price": "Price<br></br>by agreement",
       "action": "Discuss the approach"
     },
@@ -388,7 +402,7 @@
     "whatWeDo": "WHAT WE DO",
     "whatYouGet": "WHAT YOU RECEIVE",
     "exampleLabel": "EXAMPLE DELIVERABLES · OUTLINE",
-    "fineprint": "Stages depend on the chosen package. Site visits, design supervision and procurement are agreed separately; in-person support is not guaranteed for international clients.",
+    "fineprint": "The scope of each stage depends on the chosen package. Site visits, design supervision and procurement are agreed separately; on-site availability depends on location.",
     "steps": {
       "sketch": {
         "name": "Initial design",
@@ -434,7 +448,7 @@
     "philosophy": "My work draws on salutogenic and biophilic design. These approaches help shape a project around an understandable layout, everyday usability and a connection with nature.",
     "principles": {
       "education": {
-        "title": "Master’s degree",
+        "title": "Master’s degree in design",
         "description": "A master’s degree forms my academic foundation. In my work, I combine theoretical training with the analysis of layouts, materials and the ways a space will be used."
       },
       "salutogenic": {
@@ -461,7 +475,7 @@
   "interiorContact": {
     "eyebrow": "LET'S BEGIN YOUR STORY",
     "sectionIndex": "06 / CONTACT",
-    "title": "What will<br></br><accent>your place be?</accent>",
+    "title": "What will<br></br><accent>your space be?</accent>",
     "description": "Tell me about the space you imagine. Even if it is just a feeling for now.",
     "formatLabel": "A COMFORTABLE WAY TO CONNECT",
     "format": "Messages or a video call",
@@ -497,28 +511,28 @@
     },
     "service": "Service",
     "message": {
-      "label": "What do you imagine?",
+      "label": "How do you envision the space?",
       "placeholder": "A few words about your space and wishes"
     },
     "video": "I would be happy to start with a video call",
-    "demoNotice": "Demonstration form. Your data is not sent or stored.",
+    "demoNotice": "This form is in preview mode — to get in touch directly, please send an email.",
     "submit": "Discuss the project",
     "enableJavaScript": "Enable JavaScript to try the demonstration form.",
     "preview": {
       "caption": "CONFIRMATION PREVIEW",
       "title": "The first step towards your space.",
       "description": "Once submissions are connected, Irina will receive your brief, review the details and reply using your contact information.",
-      "notice": "This is a demonstration: no request has been sent.",
+      "notice": "This is a confirmation preview: no request has been sent.",
       "back": "Back to the form"
     }
   },
   "interiorFooter": {
-    "motto": "Nature. Architecture.<br></br>Your way of living.",
+    "motto": "Nature. Architecture.<br></br>Your rhythm of life.",
     "navigation": "Footer navigation",
     "discuss": "Discuss a project",
     "invitation": "Let's create something<br></br>that is yours.",
     "caption": "INTERIOR DESIGN · DESIGN CONCEPT",
-    "legalNote": "Contact and legal information will be added after approval."
+    "legalNote": "Original portfolio of Irina Verbitsky."
   },
   "sectionNavigation": {
     "label": "Page section navigation",
@@ -535,7 +549,7 @@
     "eyebrow": "FEATURED PROJECTS",
     "sectionIndex": "01 / PORTFOLIO",
     "title": "Every space has<br></br><accent>its own character.</accent>",
-    "description": "Different cities. Different stories.<br></br>The same attention to how you want to live.",
+    "description": "Different cities and different stories,<br></br>with the same attention to how you live.",
     "gallery": "View all projects",
     "closing": "From a first impression to your own story.",
     "chooseService": "Choose how we work",
@@ -563,10 +577,10 @@
     "miami": {
       "name": "Miami",
       "country": "USA",
-      "city": "MIAMI",
+      "city": "Miami",
       "summary": "Nature within the space",
       "description": "A residential interior in Miami: light, natural tones and attention to everyday life. The visualizations reveal the space, from the overall composition to its individual details.",
-      "story": "This is introductory copy for the project page. The designer's story will appear here: the original brief, the development of the idea and the reasons behind the choice of materials and solutions.",
+      "story": "The project balances natural daylight, tactile organic materials and calm geometry. Layout and finishes are shaped around everyday comfort, creating an open, serene sense of home.",
       "spaceType": "House",
       "imageAlt": "Image of the Miami project",
       "media": {
@@ -618,7 +632,7 @@
       "city": "Dubai",
       "summary": "Light, texture and geometry",
       "description": "Dubai: light, texture and geometry. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "The interior builds on the interplay of light, rich textures and crisp architectural geometry. The visuals trace a cohesive apartment — from airy living spaces down to tactile surface details.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for Dubai, view 1",
       "media": {
@@ -726,7 +740,7 @@
       "city": "Los Angeles",
       "summary": "The warmer side of architecture",
       "description": "Los Angeles: the warmer side of architecture. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A warm palette, soft daylight and natural finishes bring an inviting, lived-in warmth to clean architecture. Each zone supports a relaxed and natural rhythm of daily life.",
       "spaceType": "House",
       "imageAlt": "Interior visualization for Los Angeles, view 1",
       "media": {
@@ -770,11 +784,11 @@
     },
     "smallHouse": {
       "name": "Small House",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "Rich accents and calm textures",
       "description": "Small House: rich accents and calm textures. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A compact home where rich colour accents are balanced by calm natural textures. Thoughtful spatial organization preserves openness and warmth in every room.",
       "spaceType": "House",
       "imageAlt": "Interior visualization for Small House, view 1",
       "media": {
@@ -822,11 +836,11 @@
     },
     "apartmentForTwo": {
       "name": "Apartment for Two",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "A light-filled home for two",
       "description": "Apartment for Two: a light-filled home for two. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A luminous, serene interior tailored for comfortable living for two. Soft tonal transitions, discreet storage and generous daylight give the apartment an effortless sense of calm.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for Apartment for Two, view 1",
       "media": {
@@ -874,11 +888,11 @@
     },
     "downtownHouse": {
       "name": "Downtown House",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "Soft tones for city living",
       "description": "Downtown House: soft tones for city living. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "Soft tones and balanced proportions turn a city house into a calm retreat from the urban pace. Natural materials add warmth, depth and tactile comfort.",
       "spaceType": "House",
       "imageAlt": "Interior visualization for Downtown House, view 1",
       "media": {
@@ -926,11 +940,11 @@
     },
     "countryHouse": {
       "name": "Country House",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "Open spaces and a natural palette",
       "description": "Country House: open spaces and a natural palette. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "Open volumes, generous daylight and an earthy natural palette connect the interior seamlessly to its surroundings, supporting the unhurried calm of country living.",
       "spaceType": "House",
       "imageAlt": "Interior visualization for Country House, view 1",
       "media": {
@@ -958,11 +972,11 @@
     },
     "flat": {
       "name": "Apartment",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "Contrast, wood and expressive details",
       "description": "Apartment: contrast, wood and expressive details. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "An expressive dialogue of crisp contrasts and warm timber gives this apartment a composed, contemporary character, uniting every room through thoughtful detailing.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for Apartment, view 1",
       "media": {
@@ -1010,11 +1024,11 @@
     },
     "homeWithCats": {
       "name": "A Home with Cats",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "Light, green tones and comfort",
       "description": "A Home with Cats: light, green tones and comfort. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A bright interior infused with natural greens, designed around the daily comfort of both the owners and their cats. Durable tactile materials blend seamlessly into a welcoming home.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for A Home with Cats, view 1",
       "media": {
@@ -1058,11 +1072,11 @@
     },
     "banya": {
       "name": "Bathhouse",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "Wood, water and a space to unwind",
       "description": "Bathhouse: wood, water and a space to unwind. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A dedicated retreat built around natural wood, water and soft atmospheric lighting. Materials and lighting scenarios work together to invite quiet rest and restoration.",
       "spaceType": "House",
       "imageAlt": "Interior visualization for Bathhouse, view 1",
       "media": {
@@ -1110,11 +1124,11 @@
     },
     "kidsRoom": {
       "name": "Kids’ Room",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "A space for play, study and rest",
       "description": "Kids’ Room: a space for play, study and rest. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A thoughtful children’s room where zones for play, study and rest are clearly organized and ready to evolve over time, grounded in a calm, visually comfortable palette.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for Kids’ Room, view 1",
       "media": {
@@ -1162,11 +1176,11 @@
     },
     "krylaty": {
       "name": "Krylaty",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "A light interior with deep green accents",
       "description": "Krylaty: a light interior with deep green accents. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A luminous neutral backdrop brought to life by deep green accents and soft natural textures, keeping the interior airy while giving it unmistakable character.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for Krylaty, view 1",
       "media": {
@@ -1198,11 +1212,11 @@
     },
     "magellanStreet": {
       "name": "Magellan Street",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "Dark tones and warm wood textures",
       "description": "Magellan Street: dark tones and warm wood textures. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "The quiet depth of dark tones is softened by warm timber grain and layered lighting, creating an intimate, composed atmosphere made for unwinding.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for Magellan Street, view 1",
       "media": {
@@ -1254,7 +1268,7 @@
       "city": "Miami",
       "summary": "A compact space with vibrant accents",
       "description": "Miami Studio: a compact space with vibrant accents. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A compact Miami studio where every square metre works effortlessly, energized by vibrant accents that bring a lively coastal mood without overwhelming the space.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for Miami Studio, view 1",
       "media": {
@@ -1306,7 +1320,7 @@
       "city": "Miami",
       "summary": "Geometry, light and varied finishes",
       "description": "Miami Bathroom: geometry, light and varied finishes. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A bathroom interior defined by refined geometry, layered lighting scenarios and contrasting surface finishes — bringing a calm, spa-like quality to daily rituals.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for Miami Bathroom, view 1",
       "media": {
@@ -1358,7 +1372,7 @@
       "city": "Moscow",
       "summary": "A light foundation and colourful accents",
       "description": "Moscow Residence: a light foundation and colourful accents. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A bright, airy residential foundation punctuated by measured colour accents and sculptural furnishings, balancing modern lightness with expressive personality.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for Moscow Residence, view 1",
       "media": {
@@ -1410,7 +1424,7 @@
       "city": "Miami",
       "summary": "A workplace with red accents",
       "description": "Miami Office: a workplace with red accents. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A commercial office interior in Miami pairing everyday workplace ergonomics with confident red accents — supporting focus while setting a distinctive tone for client meetings.",
       "spaceType": "Office",
       "imageAlt": "Interior visualization for Miami Office, view 1",
       "media": {
@@ -1454,11 +1468,11 @@
     },
     "riverPark": {
       "name": "River Park",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "Natural motifs and expressive textures",
       "description": "River Park: natural motifs and expressive textures. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "Organic motifs, a calm palette and tactile finishes bring a quiet sense of nature indoors, uniting architectural surfaces, furnishings and details into one cohesive home.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for River Park, view 1",
       "media": {
@@ -1506,11 +1520,11 @@
     },
     "winterSummer": {
       "name": "Winter / Summer",
-      "country": "Location to be confirmed",
-      "city": "—",
+      "country": "Private project",
+      "city": "Residential interior",
       "summary": "A soft palette and changing moods",
       "description": "Winter / Summer: a soft palette and changing moods. The gallery brings together interior visualizations, material combinations and design details.",
-      "story": "This is a placeholder for the project story. It can describe the initial brief, the development of the concept and the design decisions. Confirmed details and the designer’s own story will be added later.",
+      "story": "A gentle palette and thoughtful lighting scenarios allow the interior to shift naturally with the seasons and time of day, feeling calm and welcoming all year round.",
       "spaceType": "Apartment",
       "imageAlt": "Interior visualization for Winter / Summer, view 1",
       "media": {
