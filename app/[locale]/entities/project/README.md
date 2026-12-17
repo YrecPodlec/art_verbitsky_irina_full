@@ -10,6 +10,11 @@
 | [ui/ProjectCoverImage.tsx](ui/ProjectCoverImage.tsx) | Одно серверное фоновое изображение для hero и превью шоурума |
 | [model/getProjectCover.ts](model/getProjectCover.ts) | Выбор обложки по `coverMediaId`, без запросов и JSX |
 | [model/getProjects.ts](model/getProjects.ts) | Серверный перевод и итоговый тип `Project` |
+| [model/projectSections.ts](model/projectSections.ts) | Семь блоков: начальные настройки, проверка ID и отбор видимых |
+| [sections.ts](sections.ts) | Вход конструктора без серверных зависимостей |
+| [ui/ProjectSectionFields.tsx](ui/ProjectSectionFields.tsx) | Общие поля создания и редактирования блоков |
+| [api/editProjectSections.ts](api/editProjectSections.ts) | Защищённое чтение/обновление только sections |
+| [api/getProjectImagePreview.ts](api/getProjectImagePreview.ts) | Ограниченное web-превью без выдачи оригинальных URL |
 | [model/projectClassification.ts](model/projectClassification.ts) | Фиксированные группы категорий и проверка сочетания с типом |
 | [model/projectClassification.test.mjs](model/projectClassification.test.mjs) | Тесты всех сочетаний и ошибочных данных |
 | [classification.ts](classification.ts) | Публичный вход проверки, безопасный для сервера и клиентской формы |
@@ -20,6 +25,9 @@
 ## Какие данные хранить где
 
 В MongoDB: идентификаторы, характеристики, `featured`, массив изображений и их URL.
+Также `sections`: семь объектов с enabled и mediaIds. [Инструкция](../../../../prisma/SECTIONS.md).
+В публичные данные исходные URL не передаются: `getProjects` и API заменяют их
+на адреса web-превью `/api/project-images/<projectId>/<imageId>`.
 `featured` отмечает подборку портфолио, не избранное пользователя.
 В `messages.projects.<contentKey>`: название, страна, город, `summary` для карточки,
 `description` для описания страницы и `story` для истории. Название категории берём

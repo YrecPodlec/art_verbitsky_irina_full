@@ -6,9 +6,8 @@
   padding: 0;
   border: .0625rem solid rgba(232, 214, 160, .33);
   border-radius: 50%;
-  background-color: rgba(8, 43, 34, .72);
+  background-color: rgba(8, 43, 34, .88);
   color: var(--color-paper);
-  backdrop-filter: blur(.5rem);
 
   &:disabled {
     cursor: not-allowed;

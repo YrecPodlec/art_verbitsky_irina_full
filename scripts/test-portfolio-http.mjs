@@ -34,7 +34,7 @@ function checkPagination(html, current, total, label) {
   check(nav.includes('rel="prev"') === (current > 1) && nav.includes('rel="next"') === (current < total), `${label}: available arrows are real navigation links`);
 }
 
-for (const locale of ['ru', 'en']) {
+for (const locale of ['ru', 'en', 'sr']) {
   const catalog = await read(`/${locale}/gallery`);
   check(catalog.includes('id="catalog"'), `${locale}: catalog renders on server`);
   if (!project) continue;
@@ -70,7 +70,7 @@ for (const locale of ['ru', 'en']) {
     checkPagination(officePage, 1, 1, `${locale}: single-page office filter`);
   }
   const details = await read(`/${locale}/gallery/${project.slug}`);
-  check(details.includes('id="visuals"') && details.includes('id="documents"'), `${locale}: visuals and drawings sections exist`);
+  check(details.includes('id="visuals"') && !details.includes('id="documents"') && !details.includes('id="result"'), `${locale}: visuals exist; documentation and result are hidden`);
   check(details.includes('<dialog'), `${locale}: native image viewer is rendered`);
   if (project.media.some((image) => image.category === 'visualization')) {
     check(details.includes('data-layout="masonry"'), `${locale}: visualizations use the Pinterest layout`);
@@ -99,10 +99,10 @@ if (process.argv.includes('--all-projects') && records.length) {
   check(found.length === records.length && new Set(found).size === records.length,
     'pagination: every published project appears exactly once');
   for (const item of records) {
-    for (const locale of ['ru', 'en']) {
+    for (const locale of ['ru', 'en', 'sr']) {
       const html = await read(`/${locale}/gallery/${item.slug}`);
       check(html.includes('id="visuals"') && !html.includes('MISSING_MESSAGE') &&
-        !html.includes('NEXT_NOT_FOUND') && html.includes(item.media[0].url.split('/').pop()),
+        !html.includes('NEXT_NOT_FOUND') && html.includes(item.media[0].id),
       `${locale}: ${item.slug} case resolves with images and translations`);
     }
     const cover = item.media.find((image) => image.id === item.coverMediaId) ?? item.media[0];
@@ -113,7 +113,7 @@ if (process.argv.includes('--all-projects') && records.length) {
       (await result.arrayBuffer()).byteLength > 0, `cover optimizer: ${item.slug}`);
   }
   const offices = records.filter((item) => item.type === 'commercial' && item.category === 'office');
-  for (const locale of ['ru', 'en']) {
+  for (const locale of ['ru', 'en', 'sr']) {
     const ids = cardIds(await read(`/${locale}/gallery?type=commercial&category=office`));
     check(ids.length === offices.length && offices.every((item) => ids.includes(item.id)), `${locale}: office filter excludes residential projects`);
   }

@@ -73,6 +73,23 @@ type ProjectMedia {
   room String?
 }
 
+// Вложенные настройки блока. mediaIds ссылаются на media.id этого же проекта.
+// Порядок массива определяет порядок кадров, отдельное поле order не требуется.
+type ProjectSectionSettings {
+  enabled  Boolean  @default(false)
+  mediaIds String[]
+}
+
+type ProjectSections {
+  request   ProjectSectionSettings
+  before    ProjectSectionSettings
+  layout    ProjectSectionSettings
+  concept   ProjectSectionSettings
+  visuals   ProjectSectionSettings
+  documents ProjectSectionSettings
+  result    ProjectSectionSettings
+}
+
 // Один документ = один проект. Список документов получаем через findMany().
 model Project {
   id String @id @default(auto()) @map("_id") @db.ObjectId
@@ -110,6 +127,9 @@ model Project {
   // {x: 50, y: 50} — центр; {x: 100, y: 50} — правая сторона изображения.
   coverPosition ImagePosition?
   media         ProjectMedia[]
+  // Optional только для чтения старых записей до обновления БД.
+  // API всегда сохраняет полный объект из семи блоков; MongoDB проверяет структуру.
+  sections      ProjectSections?
 
   createdAt   DateTime  @default(now())
   updatedAt   DateTime  @updatedAt

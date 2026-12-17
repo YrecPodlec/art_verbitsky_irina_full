@@ -1,12 +1,13 @@
 import 'server-only';
 import en from '@/messages/en.json';
 import ru from '@/messages/ru.json';
+import sr from '@/messages/sr.json';
 import {ProjectInputError} from '../model/parseProjectInput';
 
-// Сейчас поддерживаются две локали. При добавлении языка включи его словарь и здесь.
+// Все поддерживаемые локали должны иметь заполненные метаданные проекта перед публикацией.
 export function assertProjectTranslations(data: {contentKey: string; media: {contentKey: string}[]}) {
   const images = data.media;
-  for (const messages of [en, ru]) {
+  for (const messages of [en, ru, sr]) {
     const project = (messages.projects as Record<string, Record<string, unknown>>)[data.contentKey];
     if (!project || !['name', 'country', 'city', 'summary', 'description', 'story'].every((key) => typeof project[key] === 'string')) {
       throw new ProjectInputError('contentKey');

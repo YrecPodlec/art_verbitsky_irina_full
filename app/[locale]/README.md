@@ -7,7 +7,7 @@
 
 | Папка или файл | Что здесь менять |
 | --- | --- |
-| [layout.tsx](layout.tsx) | Общую техническую оболочку и словарь клиентских компонентов, без конкретной шапки |
+| [layout.tsx](layout.tsx) | Общую шапку сайта, техническую оболочку и словарь клиентских компонентов |
 | [(home)](<(home)/README.md>) | Новую главную `/ru` или `/en`, её layout и Art-заготовку |
 | [(pages)](<(pages)/README.md>) | Состав отдельных страниц |
 | [widgets](widgets/README.md) | Крупные блоки: первый экран, проекты, услуги, контакты |
@@ -24,17 +24,18 @@
 ## Что делает layout
 
 `layout.tsx` проверяет язык, устанавливает его для серверного рендера и создаёт
-`html` с нужным `lang`. Здесь подключены глобальные стили, но не конкретная шапка.
+`html` с нужным `lang`. Здесь подключены глобальные стили и общая фиксированная шапка.
 `generateStaticParams` перечисляет языки из `routing.locales`.
 
-`NextIntlClientProvider` передаёт клиенту только `siteHeader`.
+`NextIntlClientProvider` передаёт клиенту только `siteHeader` и общие `contacts`.
 Новый клиентский компонент с другим `useTranslations` потребует передачи его словаря
 или готовых переведённых строк через props. Серверные блоки получают перевод сами.
 
-Новая главная собирается в `(home)/page.tsx`, её шапка — в `(home)/layout.tsx`.
+Новая главная собирается в `(home)/page.tsx`, её тема и футер — в `(home)/layout.tsx`.
 Массив направлений — `entities/direction/model/directions.mock.json`.
 Переводы — `home` и `siteFooter`; общий email — `shared/config/site.ts`.
-`SiteHeader` подключён только в `(pages)/interior/layout.tsx` через `FixedHeaderShell`.
+`SiteHeader` подключён один раз в `layout.tsx` через `FixedHeaderShell`.
+Центральные ссылки по разделам — `widgets/siteHeader/model/headerNavigation.ts`.
 Интерьер собирается в [(pages)/interior/page.tsx](<(pages)/interior/page.tsx>).
 
 ## Как читать компонент

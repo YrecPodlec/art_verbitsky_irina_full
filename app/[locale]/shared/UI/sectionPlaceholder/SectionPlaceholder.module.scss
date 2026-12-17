@@ -12,13 +12,13 @@
 
 .page p {
   color: #c5b880;
-  font: .75rem 'InteriorSecond', Arial, sans-serif;
+  font: .75rem var(--font-body);
   letter-spacing: .14em;
   text-transform: uppercase;
 }
 
 .page h1 {
-  font: 400 clamp(3rem, 8vw, 7rem)/1.1 'InteriorMain', Georgia, serif;
+  font: 400 clamp(3rem, 8vw, 7rem)/1.1 var(--font-display);
 }
 
 .backLink {

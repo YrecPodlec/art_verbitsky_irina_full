@@ -10,6 +10,8 @@
 | [breadcrumbs](breadcrumbs/README.md) | `Breadcrumbs`: отображение готовой цепочки страниц |
 | [pagination](pagination/README.md) | `Pagination`: номера страниц, прямые стрелки и неактивные состояния |
 | [fixedHeaderShell](fixedHeaderShell/README.md) | Место под фиксированную шапку без глобального отступа на всех страницах |
+| [imageInteractionGuard](imageInteractionGuard/README.md) | Ограничение контекстного меню и drag только для изображений |
+| [contactDetails](contactDetails/README.md) | Общая почта, телефон и переводимые подписи контактов |
 | [accordion](accordion/README.md) | `AccordionItem`: раскрывающийся пункт на `details` |
 | [formField](formField/README.md) | `FormField`: подпись и оформление input/select/textarea |
 | [icons](icons/README.md) | SVG-стрелки и сердце |

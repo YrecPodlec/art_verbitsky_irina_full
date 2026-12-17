@@ -5,6 +5,7 @@ import path from 'node:path';
 import {directions, type Direction} from './directions';
 import ru from '@/messages/ru.json';
 import en from '@/messages/en.json';
+import sr from '@/messages/sr.json';
 
 test('Направления: уникальные id и ключи, реальные локальные изображения и внутренние ссылки', () => {
   assert.ok(directions.length > 0);
@@ -14,8 +15,8 @@ test('Направления: уникальные id и ключи, реаль�
     assert.ok(existsSync(path.join(process.cwd(), 'public', item.image)));
   }
 });
-test('Все карточки имеют полный набор переводов в обеих локалях', () => {
-  for (const messages of [ru, en]) {
+test('Все карточки имеют полный набор переводов во всех локалях', () => {
+  for (const messages of [ru, en, sr]) {
     const dictionary = messages.home.directions.items as Record<string, Record<string, string>>;
     for (const item of directions) for (const key of ['code', 'tag', 'kicker', 'title', 'description', 'action', 'imageAlt']) {
       assert.ok(dictionary[item.contentKey]?.[key]?.trim(), `${item.contentKey}.${key}`);

@@ -79,7 +79,21 @@
       "back": "← Back to home"
     }
   },
+  "contacts": {
+    "email": "Email",
+    "phone": "Phone",
+    "phonePending": "Full number to be confirmed"
+  },
   "siteFooter": {
+    "rights": {
+      "title": "Materials are protected by copyright",
+      "ownership": "Irina Verbitsky’s original projects, visualizations, drawings, photographs and texts are her intellectual property. Other materials belong to their respective rights holders.",
+      "noDownload": "No downloading or copying",
+      "noAttributionTheft": "Do not claim authorship",
+      "noCommercial": "No commercial use",
+      "terms": "Downloading, copying, republication and commercial use require the rights holder’s written permission, except where permitted by law. Crediting the author does not replace permission to use the materials.",
+      "permission": "For permission to use the materials:"
+    },
     "motto": "Space.\nArt. You.",
     "directionsLabel": "Explore",
     "exploreLabel": "Discover",
@@ -192,7 +206,6 @@
       }
     },
     "viewer": {
-      "original": "Open original",
       "open": "Open image",
       "close": "Close viewer",
       "previous": "Previous image",
@@ -202,12 +215,24 @@
     }
   },
   "projectAdmin": {
-    "title": "Add a project",
+    "createTitle": "Add a new project",
+    "sectionsTitle": "Project page sections",
+    "sectionsHint": "Enable sections and assign images to each. Text stays in messages. Documentation and completed interiors are disabled initially.",
+    "sectionEnabled": "Show section",
+    "sectionImages": "Select this section’s images from the project library:",
+    "noSectionImages": "Images can be assigned later. A section can also contain text only.",
+    "editSectionsTitle": "Edit an existing project’s sections",
+    "editSectionsHint": "Enter the MongoDB document ID and access key. Only section visibility and image assignments will change.",
+    "projectId": "MongoDB project ID",
+    "loadProject": "Load settings",
+    "saveSections": "Save sections",
+    "sectionsSaved": "Section settings saved.",
+    "title": "Manage projects",
     "description": "Enter the project data. Text and translations stay in messages, images stay in Blob.",
     "notice": "Opening this form does not save anything. A record is created only when you submit. Projects are saved as drafts by default.",
     "accessHint": "Enter PROJECT_ADMIN_TOKEN from the server environment. This temporary write-access key is not your MongoDB password.",
     "fields": {
-      "adminToken": "Project creation access key",
+      "adminToken": "Project management access key",
       "slug": "Slug — the project's future URL segment",
       "contentKey": "Translation key in messages.projects",
       "type": "Project type",
@@ -238,6 +263,8 @@
       "FORBIDDEN": "Requests from another website are forbidden.",
       "INVALID_PROJECT_INPUT": "Check this field. Publishing also requires translations and images.",
       "PROJECT_EXISTS": "A project with this slug or translation key already exists.",
+      "PROJECT_NOT_FOUND": "No project with this ID was found.",
+      "PROJECT_CHANGED": "This project has changed. Reload its settings before saving.",
       "DATABASE_UNAVAILABLE": "The project could not be saved. Check your MongoDB connection.",
       "INVALID_JSON": "Invalid request format.",
       "PAYLOAD_TOO_LARGE": "The request is too large. Send image links, not image files.",
@@ -1572,6 +1599,11 @@
     }
   },
   "siteHeader": {
+    "interior": "Interiors",
+    "directions": "Explore",
+    "about": "About Irina",
+    "contact": "Contact",
+    "write": "Get in touch",
     "brandLabel": "Irina Verbitsky — home",
     "brandName": "IRINA VERBITSKY",
     "brandCaption": "INTERIOR DESIGN",
@@ -1590,5 +1622,21 @@
     "languageOptions": "Site languages",
     "comingSoon": "This section is being developed",
     "backHome": "Back to home"
+  },
+  "errorPages": {
+    "notFound": {
+      "eyebrow": "404",
+      "title": "Page not found",
+      "description": "The link may have changed or this page does not exist. Return to the home page or explore the project gallery.",
+      "home": "Back to home",
+      "gallery": "Project gallery"
+    },
+    "runtime": {
+      "eyebrow": "TEMPORARY ISSUE",
+      "title": "Something went wrong",
+      "description": "We could not load this page right now. Please try refreshing or return to the home page.",
+      "retry": "Try again",
+      "home": "Back to home"
+    }
   }
 }

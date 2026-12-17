@@ -5,7 +5,7 @@
     padding: 0;
     box-sizing: border-box;
 }
-a{
+a {
     text-decoration: none;
     color: white;
 }
@@ -13,6 +13,9 @@ html {
     font-size: 1rem;
     scroll-behavior: smooth;
     scroll-padding-top: max(0rem, calc(var(--site-header-offset) + var(--anchor-scroll-adjustment)));
+    background-color: #061e18;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
 }
 :root {
     /* Палитра макета: общие цвета переиспользуются через var(), а не копируются в компоненты. */
@@ -39,10 +42,11 @@ html {
     --color-border: rgba(210, 185, 104, .24);
     --color-line: rgba(239, 191, 4, .32);
     --color-hover: rgb(0 106 54);
-    --font-display: 'InteriorMain', Georgia, serif;
-    --font-body: 'InteriorSecond', Arial, sans-serif;
+    /* Шрифты подключаются через next/font/local в locale-layout (с автоматическим preload и метриками). */
+    --font-display: var(--font-interior-main), Georgia, serif;
+    --font-body: var(--font-interior-second), Arial, sans-serif;
     --page-gutter: clamp(1.5rem, 5.2vw, 6.25rem);
-    /* На страницах без шапки нет отступа. Нужная шапка измеряет себя отдельно. */
+    /* Общая шапка записывает свою фактическую высоту после гидратации. */
     --site-header-offset: 0rem;
     --anchor-scroll-adjustment: 1rem;
     --motion-fast: 180ms;
@@ -63,24 +67,36 @@ button:focus-visible {
     outline-offset: 0.25rem;
 }
 body {
-    background-color: black;
-    color: white;
+    background-color: var(--color-forest-deep);
+    color: var(--color-paper);
 }
 
-@font-face {
-    font-family: 'InteriorMain';
-    src: url('./fonts/interior/voguersansfree.ttf') format('truetype');
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
+.skipLink {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 200;
+    padding: 0.875rem 1.25rem;
+    background: var(--color-accent-soft);
+    color: #111d19;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    transform: translateY(-220%);
+    transition: transform var(--motion-fast) var(--motion-ease);
 }
-@font-face {
-    font-family: 'InteriorSecond';
-    src: url('./fonts/interior/fractal.otf') format('opentype');
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
+.skipLink:focus-visible {
+    transform: translateY(0);
 }
+
+/* Не меняем доступность текста; ограничиваем стандартные действия только с картинками. */
+img,
+[data-protected-image] {
+    -webkit-touch-callout: none;
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
     :root {
         --motion-fast: 0.01ms;
@@ -90,6 +106,7 @@ body {
     html { scroll-behavior: auto; }
     *, *::before, *::after {
         animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
 }

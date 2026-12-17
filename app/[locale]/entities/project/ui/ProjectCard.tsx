@@ -37,7 +37,7 @@ export async function ProjectCard({
         alt={project.imageAlt}
         fill
         sizes={imageSizes}
-        quality={100}
+        quality={80}
         loading="lazy"
       />
       {index !== undefined && <span className={styles.index} aria-hidden="true">{String(index).padStart(2, '0')}</span>}
@@ -68,7 +68,7 @@ export async function ProjectCard({
       <div className={styles.imageWrap}>
         {/* По умолчанию открываем кейс по slug. href позволяет переиспользовать карточку с другим маршрутом. */}
         {href ? (
-          <Link className={styles.cover} href={href} aria-label={t('openProject', {name: project.name})}>{cover}</Link>
+          <Link className={styles.cover} href={href} tabIndex={-1} aria-label={t('openProject', {name: project.name})}>{cover}</Link>
         ) : (
           <div className={styles.cover}>{cover}</div>
         )}

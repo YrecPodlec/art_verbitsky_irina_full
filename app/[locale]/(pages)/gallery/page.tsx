@@ -12,7 +12,10 @@ import {PortfolioState} from '@/app/[locale]/shared/UI/portfolioState/PortfolioS
 import {RefreshButton} from '@/app/[locale]/shared/UI/refreshButton/RefreshButton';
 import {Breadcrumbs} from '@/app/[locale]/shared/UI/breadcrumbs';
 import {Pagination} from '@/app/[locale]/shared/UI/pagination';
+import {JsonLd} from '@/app/[locale]/shared/UI/jsonLd/JsonLd';
 import {getLocalizedBreadcrumbs} from '@/app/[locale]/shared/lib/navigation/getLocalizedBreadcrumbs';
+import {buildPageMetadata} from '@/app/[locale]/shared/lib/seo/metadata';
+import {buildBreadcrumbJsonLd, buildCollectionJsonLd} from '@/app/[locale]/shared/lib/seo/structuredData';
 import styles from './portfolio.module.scss';
 
 type Props = {params: Promise<{locale: string}>; searchParams: Promise<CatalogSearchParams>};
@@ -20,7 +23,13 @@ type Props = {params: Promise<{locale: string}>; searchParams: Promise<CatalogSe
 export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {locale} = await params;
   const t = await getTranslations({locale, namespace: 'gallery'});
-  return {title: t('metaTitle'), description: t('metaDescription')};
+  return buildPageMetadata({
+    locale,
+    pathname: '/gallery',
+    title: t('metaTitle'),
+    description: t('metaDescription'),
+    imageAlt: t('imageAlt'),
+  });
 }
 
 // Страница остаётся серверной: и карточки, и переводы доступны до выполнения JS в браузере.
@@ -28,8 +37,11 @@ export default async function GalleryPage({params, searchParams}: Props) {
   const {locale} = await params;
   setRequestLocale(locale);
   const filters = parseCatalogFilters(await searchParams);
-  const [t, messages] = await Promise.all([getTranslations('gallery'), getMessages()]);
-  const breadcrumbs = await getLocalizedBreadcrumbs('gallery');
+  const [t, messages, breadcrumbs] = await Promise.all([
+    getTranslations('gallery'),
+    getMessages(),
+    getLocalizedBreadcrumbs('gallery'),
+  ]);
   const catalog = await getProjectCatalog(filters).catch((error: unknown) => {
     unstable_rethrow(error);
     console.error('PROJECT_CATALOG_LOAD_FAILED');
@@ -37,6 +49,8 @@ export default async function GalleryPage({params, searchParams}: Props) {
   });
   const active = {...filters, page: catalog?.page ?? filters.page};
   return <main id="main">
+    <JsonLd data={buildCollectionJsonLd(locale, t('metaTitle'), t('metaDescription'))} />
+    <JsonLd data={buildBreadcrumbJsonLd(locale, breadcrumbs.items)} />
     <PortfolioHero title={t.rich('title', {br: () => <br />, accent: (text) => <em>{text}</em>})} eyebrow={t('eyebrow')} description={t('description')} background={<ProjectCoverImage contentKey="miami" preload />} breadcrumbs={<Breadcrumbs {...breadcrumbs} />}>
       <ActionLink href="#catalog" direction="down">{t('explore')}</ActionLink>
     </PortfolioHero>

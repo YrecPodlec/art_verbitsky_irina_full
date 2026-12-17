@@ -10,15 +10,15 @@
   background: transparent;
   cursor: pointer;
   color: var(--color-paper);
-  font-family: var(--font-display) sans-serif;
+  font-family: var(--font-display);
   letter-spacing: 2px;
   font-weight: 400;
   text-align: left;
   text-decoration: none;
   &:disabled { cursor: not-allowed; opacity: .5; }
   transition: color var(--motion-fast) var(--motion-ease),
-    font-size var(--motion-standard) var(--motion-ease),
-    padding var(--motion-standard) var(--motion-ease);
+    background-color var(--motion-fast) var(--motion-ease),
+    border-color var(--motion-fast) var(--motion-ease);
 
   // Прозрачный зелёный слой плавно появляется поверх любого варианта ссылки.
   &::before {
@@ -85,9 +85,7 @@
   height: var(--arrow-size);
   flex: none;
   margin-left: auto;
-  transition: transform var(--motion-standard) var(--motion-ease),
-    width var(--motion-standard) var(--motion-ease),
-    height var(--motion-standard) var(--motion-ease);
+  transition: transform var(--motion-standard) var(--motion-ease);
 }
 
 // Тонкие декоративные линии сохранены из макета; размеры и отступы идут с шагом .25rem.

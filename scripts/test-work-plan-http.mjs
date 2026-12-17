@@ -10,7 +10,7 @@ assert.equal(original.subarray(1, 4).toString(), 'PNG');
 const width = original.readUInt32BE(16), height = original.readUInt32BE(20);
 const hash = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const urls = new Set();
-for (const locale of ['ru', 'en']) {
+for (const locale of ['ru', 'en', 'sr']) {
   const response = await fetch(new URL(`/${locale}/interior`, base), {signal: AbortSignal.timeout(20000)});
   assert.equal(response.status, 200);
   // Страница может ждать MongoDB в других блоках. Читаем только до готового img плана.

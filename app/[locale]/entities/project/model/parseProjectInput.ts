@@ -1,13 +1,9 @@
 import type {Prisma} from '@/app/generated/prisma/client';
+import {site} from '@/app/[locale]/shared/config/site';
 import {isProjectClassification} from './projectClassification';
-
-export class ProjectInputError extends Error {
-  field: string;
-  constructor(field: string) {
-    super('INVALID_PROJECT_INPUT');
-    this.field = field;
-  }
-}
+import {ProjectInputError} from './projectInputError';
+import {parseProjectSections} from './projectSections';
+export {ProjectInputError} from './projectInputError';
 
 function object(value: unknown, field: string): Record<string, unknown> {
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new ProjectInputError(field);
@@ -73,7 +69,7 @@ export function parseProjectInput(value: unknown) {
     if (!local) {
       let parsed: URL;
       try { parsed = new URL(url); } catch { throw new ProjectInputError(`${field}.url`); }
-      if (parsed.protocol !== 'https:' || parsed.hostname !== 'mstvzrmidf14lpdu.public.blob.vercel-storage.com'
+      if (parsed.protocol !== 'https:' || parsed.hostname !== site.blobHost
         || parsed.port || parsed.username || parsed.password || parsed.search || parsed.hash || !parsed.pathname.startsWith('/projects/')) {
         throw new ProjectInputError(`${field}.url`);
       }
@@ -102,6 +98,7 @@ export function parseProjectInput(value: unknown) {
   return {
     slug, contentKey, ...classification, publicationStatus, featured,
     countryCode, citySlug, areaM2, year, media, coverMediaId, coverPosition,
+    sections: parseProjectSections(input.sections, media),
     publishedAt: publicationStatus === 'published' ? new Date() : undefined,
   } satisfies Prisma.ProjectCreateInput;
 }

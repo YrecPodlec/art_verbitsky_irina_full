@@ -4,6 +4,7 @@ import {createRequire} from 'node:module';
 import {PrismaClient, type Prisma} from '../app/generated/prisma/client';
 import {assertProjectClassification} from '../app/[locale]/entities/project/model/projectClassification';
 import {projectValidator} from './projectValidator';
+import {createDefaultProjectSections} from '../app/[locale]/entities/project/model/projectSections';
 
 const prisma = new PrismaClient({log: []});
 const require = createRequire(import.meta.url);
@@ -77,7 +78,7 @@ async function initialize() {
   console.log('Индексы Prisma применены.');
 
   assertProjectClassification(miami);
-  if (!existing) await prisma.project.create({data: miami});
+  if (!existing) await prisma.project.create({data: {...miami, sections: createDefaultProjectSections(miami.media)}});
   console.log(existing ? 'Майами уже существует; данные не перезаписаны.' : 'Добавлен проект Майами с обложкой из Blob.');
 }
 

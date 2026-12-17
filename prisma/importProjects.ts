@@ -6,7 +6,7 @@ import {assertProjectClassification} from '../app/[locale]/entities/project/mode
 import {assertProjectTranslations} from '../app/[locale]/entities/project/api/projectTranslations';
 import catalog from './project-import.catalog.json';
 import {buildProjectImport, type InspectedImage} from './buildProjectImport';
-import {projectValidator} from './projectValidator';
+import {projectValidator, classificationValidator} from './projectValidator';
 
 const prisma = new PrismaClient({log: []});
 const apply = process.argv.includes('--apply');
@@ -41,7 +41,7 @@ async function main() {
   if (!collection) throw new Error('PROJECTS_COLLECTION_MISSING');
   const previous = collection.options?.validator;
   // Чужие правила нельзя затирать. Здесь допускаем пустое правило или нашу версию.
-  if (previous && Object.keys(previous).length && !isDeepStrictEqual(previous, projectValidator)) {
+  if (previous && Object.keys(previous).length && !isDeepStrictEqual(previous, projectValidator) && !isDeepStrictEqual(previous, classificationValidator)) {
     throw new Error('EXISTING_VALIDATOR_REQUIRES_REVIEW');
   }
   const indexResult = await prisma.$runCommandRaw({listIndexes: 'projects'});

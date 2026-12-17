@@ -11,6 +11,8 @@
 | [favoriteProject](favoriteProject/README.md) | Заготовка добавления проекта в избранное | Карточки проектов |
 | [filterProjects](filterProjects/README.md) | Поиск и URL-фильтры серверного каталога | Галерея |
 | [viewProjectMedia](viewProjectMedia/README.md) | Сетка и увеличенный просмотр изображений | Кейсы проектов |
+| [createProject](createProject/README.md) | Создание проекта и назначение блоков | Admin / projects |
+| [editProjectSections](editProjectSections/README.md) | Видимость и изображения блоков существующего проекта | Admin / projects |
 | [profileButton](profileButton/README.md) | Заготовка входа в профиль | Навбар и футер |
 | [mainCardFeature](mainCardFeature/README.md) | Список переходов исходной главной страницы | `app/[locale]/page.tsx` |
 
@@ -30,7 +32,7 @@
 Изменение одного не означает автоматического изменения другого.
 
 Клиентская feature получает готовые строки через props либо использует переданный
-словарь. Общий провайдер переводов сейчас содержит только `siteHeader`.
+словарь. Общий провайдер переводов сейчас содержит `siteHeader` и общие `contacts`.
 Подробности — в [локализации](../../../i18n/README.md).
 
 Для новой возможности профиля или избранного требуется реализовать её поведение,

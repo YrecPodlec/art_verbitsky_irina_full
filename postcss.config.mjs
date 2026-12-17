@@ -1,7 +1,6 @@
+// Проект использует SCSS-модули без Tailwind CSS; пустая конфигурация убирает лишний прогон PostCSS.
 const config = {
-  plugins: {
-    "@tailwindcss/postcss": {},
-  },
+  plugins: {},
 };
 
 export default config;

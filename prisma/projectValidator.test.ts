@@ -5,7 +5,17 @@ import {projectValidator} from './projectValidator';
 
 test('MongoDB требует оба поля классификации и объект документа', () => {
   assert.equal(projectValidator.$jsonSchema.bsonType, 'object');
-  assert.deepEqual(projectValidator.$jsonSchema.required, ['type', 'category']);
+  assert.deepEqual(projectValidator.$jsonSchema.required, ['type', 'category', 'sections']);
+});
+
+test('БД требует семь блоков, boolean, уникальные ID и проверку принадлежности изображений', () => {
+  const schema = projectValidator.$jsonSchema.properties.sections;
+  assert.equal(schema.required.length, 7);
+  for (const section of Object.values(schema.properties)) {
+    assert.equal(section.properties.enabled.bsonType, 'bool');
+    assert.equal(section.properties.mediaIds.uniqueItems, true);
+  }
+  assert.equal(projectValidator.$expr.$and.length, 7);
 });
 
 for (const type of Object.keys(categoriesByType)) {

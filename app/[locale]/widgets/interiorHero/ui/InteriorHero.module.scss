@@ -34,7 +34,6 @@
   z-index: 1;
   max-width: 100%;
   padding-top: clamp(3.75rem, 7vh, 6rem);
-  transition: padding-top var(--motion-standard) var(--motion-ease);
 }
 
 .breadcrumbs {
@@ -67,7 +66,6 @@
   line-height: 1.09;
   letter-spacing: -.025em;
   overflow-wrap: break-word;
-  transition: font-size var(--motion-standard) var(--motion-ease);
 
   > span {
     color: var(--color-gold);
@@ -112,12 +110,7 @@
   border-right: .0625rem solid rgba(239, 191, 4, .28);
   border-top-right-radius: 14.5rem;
   pointer-events: none;
-  transition: right var(--motion-standard) var(--motion-ease),
-    top var(--motion-standard) var(--motion-ease),
-    bottom var(--motion-standard) var(--motion-ease),
-    width var(--motion-standard) var(--motion-ease),
-    border-radius var(--motion-standard) var(--motion-ease),
-    opacity var(--motion-standard) var(--motion-ease);
+  transition: opacity var(--motion-standard) var(--motion-ease);
 
   &::before {
     content: '';

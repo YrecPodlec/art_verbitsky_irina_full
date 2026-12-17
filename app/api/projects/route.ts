@@ -1,8 +1,11 @@
+import {revalidateTag} from 'next/cache';
 import {getProjectRecords} from '@/app/[locale]/entities/project/api/getProjectRecords';
 import {createProject} from '@/app/[locale]/entities/project/api/createProject';
 import {ProjectInputError} from '@/app/[locale]/entities/project/model/parseProjectInput';
 import {checkAdminAccess} from '@/app/[locale]/shared/lib/api/adminAccess';
 import {readJson} from '@/app/[locale]/shared/lib/api/readJson';
+import {parseProjectSections} from '@/app/[locale]/entities/project/model/projectSections';
+import {projectImageUrl} from '@/app/[locale]/entities/project/model/projectImageUrl';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -22,8 +25,11 @@ export async function GET(request: Request) {
   try {
     const records = await getProjectRecords({featured: featuredValue === null ? undefined : featuredValue === 'true', limit});
     // Поля ответа выбираем явно. Имя/описание/история клиент читает из messages по contentKey.
-    return json(records.map(({id, slug, contentKey, type, category, countryCode, citySlug, areaM2, year, featured, coverMediaId, coverPosition, media}) => ({
-      id, slug, contentKey, type, category, countryCode, citySlug, areaM2, year, featured, coverMediaId, coverPosition, media,
+    return json(records.map(({id, slug, contentKey, type, category, countryCode, citySlug, areaM2, year, featured, coverMediaId, coverPosition, media, sections}) => ({
+      id, slug, contentKey, type, category, countryCode, citySlug, areaM2, year, featured, coverMediaId, coverPosition,
+      sections: parseProjectSections(sections ?? undefined, media),
+      media: media.map((image) => ({id: image.id, contentKey: image.contentKey, category: image.category,
+        url: projectImageUrl(id, image.id), width: image.width, height: image.height})),
     })));
   } catch {
     console.error('PROJECTS_API_READ_FAILED');
@@ -37,6 +43,7 @@ export async function POST(request: Request) {
   if (accessError) return json({error: accessError.error}, accessError.status);
   try {
     const project = await createProject(await readJson(request));
+    revalidateTag('projects', {expire: 0});
     return json(project, 201);
   } catch (error: unknown) {
     if (error instanceof ProjectInputError) return json({error: 'INVALID_PROJECT_INPUT', field: error.field}, 400);

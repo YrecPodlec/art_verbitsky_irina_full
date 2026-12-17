@@ -16,25 +16,25 @@ async function read(route) {
   check(!/MISSING_MESSAGE|FORMATTING_ERROR|NEXT_HTTP_ERROR_FALLBACK;500|PROJECT_CATALOG_LOAD_FAILED/.test(html), `${route}: no render/translation errors`);
   return html;
 }
-for (const locale of ['ru', 'en']) {
+for (const locale of ['ru', 'en', 'sr']) {
   const messages = JSON.parse(readFileSync(path.join('messages', `${locale}.json`), 'utf8'));
   const html = await read(`/${locale}`);
   check(html.includes(`lang="${locale}"`), `${locale}: document language`);
   check((html.match(/<h1\b/g) ?? []).length === 1, `${locale}: one main heading`);
   check(html.includes('data-home-page="true"'), `${locale}: new home page`);
-  check((html.match(/data-home-header="true"/g) ?? []).length === 1 && !html.includes('data-interior-header="true"'), `${locale}: only the home header`);
+  check((html.match(/data-site-header="true"/g) ?? []).length === 1 && html.includes('data-header-section="home"'), `${locale}: one shared header with home navigation`);
   check((html.match(/data-site-footer="true"/g) ?? []).length === 1, `${locale}: one common footer`);
   check(html.includes('data-directions-scroll="true"') && html.includes('tabindex="0"'), `${locale}: keyboard-accessible scroll panel`);
   const ids = [...html.matchAll(/data-direction-id="([^"]+)"/g)].map((match) => match[1]);
   check(JSON.stringify(ids) === JSON.stringify(directions.map((item) => item.id)), `${locale}: mock directions rendered in order`);
   check(directions.every((item) => html.includes(`href="/${locale}${item.href}"`)), `${locale}: localized direction links`);
   check(directions.every((item) => html.includes(messages.home.directions.items[item.contentKey].title)), `${locale}: direction titles from messages`);
-  check(html.includes('aria-controls=') && html.includes('aria-expanded="false"') && /\/_next\/static\/media\/(?:ru|us)\.[^"<>]+\.svg/.test(html), `${locale}: existing dropdown language switcher with local flags`);
+  check(html.includes('aria-controls=') && html.includes('aria-expanded="false"') && /\/_next\/static\/media\/(?:ru|us|rs)\.[^"<>]+\.svg/.test(html), `${locale}: existing dropdown language switcher with local flags`);
   check(html.includes('irina.') && html.includes('q=90'), `${locale}: local portrait and optimized images`);
   const art = await read(`/${locale}/art`);
   check(art.includes('/home/art-study.svg') && art.includes(messages.home.artPreview.title), `${locale}: art preview is a real route`);
   check(art.includes('name="robots" content="noindex'), `${locale}: placeholder is not indexed`);
-  check(art.includes('data-home-header="true"') && (art.match(/data-site-footer="true"/g) ?? []).length === 1, `${locale}: preview reuses its layout`);
+  check((art.match(/data-site-header="true"/g) ?? []).length === 1 && art.includes('data-header-section="art"') && (art.match(/data-site-footer="true"/g) ?? []).length === 1, `${locale}: preview uses the shared header and footer`);
 }
 for (const asset of ['/home/monogram.svg', '/home/art-study.svg', '/interior/irina.jpg', '/interior/interior-evening.png']) {
   const response = await fetch(new URL(asset, base), {signal: AbortSignal.timeout(15000)});

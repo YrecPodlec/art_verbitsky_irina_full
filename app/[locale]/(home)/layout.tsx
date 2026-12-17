@@ -1,11 +1,12 @@
 import type {ReactNode} from 'react';
-import {HomeHeader} from '@/app/[locale]/widgets/homeHeader';
+import {setRequestLocale} from 'next-intl/server';
 import {SiteFooter} from '@/app/[locale]/widgets/siteFooter';
-import {FixedHeaderShell} from '@/app/[locale]/shared/UI/fixedHeaderShell/FixedHeaderShell';
 import styles from './home.module.scss';
 
-// Скобки в (home) не добавляют сегмент в URL: главная остаётся /ru или /en.
-// Здесь отдельная шапка и тема главной, а общий locale-layout только задаёт язык.
-export default function HomeLayout({children}: {children: ReactNode}) {
-  return <div className={styles.root}><FixedHeaderShell header={<HomeHeader />}>{children}<SiteFooter /></FixedHeaderShell></div>;
+// Скобки в (home) не добавляют сегмент в URL: главная остаётся /ru, /en или /sr.
+// Шапка общая в locale-layout; setRequestLocale позволяет собирать группу статически (SSG).
+export default async function HomeLayout({children, params}: {children: ReactNode; params: Promise<{locale: string}>}) {
+  const {locale} = await params;
+  setRequestLocale(locale);
+  return <div className={styles.root}>{children}<SiteFooter /></div>;
 }

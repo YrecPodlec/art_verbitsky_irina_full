@@ -23,8 +23,8 @@ npm run dev
 art_verbitsky_irina/
 ├── app/
 │   └── [locale]/                 Всё приложение для выбранного языка
-│       ├── layout.tsx            Язык и общая техническая оболочка, без шапки
-│       ├── (home)/               Главная /ru или /en, своя шапка и /art
+│       ├── layout.tsx            Язык, общая фиксированная шапка и техническая оболочка
+│       ├── (home)/               Главная /ru или /en и /art
 │       ├── globals.css           Общие цвета, шрифты, анимации и базовые стили
 │       ├── (pages)/              Папка маршрутов; в адрес сайта не попадает
 │       │   ├── interior/         Страница дизайна интерьера
@@ -91,13 +91,13 @@ features, entities и shared; feature — entities и shared; entity — shared.
 | `/ru` | [Главная](<app/[locale]/(home)/page.tsx>) | Тёмная авторская главная и прокручиваемые карточки направлений |
 | `/ru/art` | [Искусство](<app/[locale]/(home)/art/page.tsx>) | Страница-заготовка отдельного направления |
 | `/ru/interior` | [Дизайн интерьера](<app/[locale]/(pages)/interior/page.tsx>) | Все блоки страницы из макета |
-| `/ru/gallery` | [Галерея](<app/[locale]/(pages)/gallery/page.tsx>) | Заглушка с хлебными крошками |
+| `/ru/gallery` | [Галерея](<app/[locale]/(pages)/gallery/page.tsx>) | Каталог проектов из MongoDB с фильтрами, поиском и кейсами |
 | `/ru/articles` | [Статьи](<app/[locale]/(pages)/articles/page.tsx>) | Заглушка с хлебными крошками |
 | `/ru/showroom` | [Шоурум](<app/[locale]/(pages)/showroom/page.tsx>) | Заглушка с хлебными крошками |
 
-Английские страницы используют те же файлы с префиксом `/en`.
-У главной собственная фиксированная шапка в [(home)/layout.tsx](<app/[locale]/(home)/layout.tsx>).
-Интерьерная шапка подключена только в `(pages)/interior/layout.tsx`.
+Английские и сербские страницы используют те же файлы с префиксами `/en` и `/sr`.
+Общая фиксированная шапка подключена один раз в [locale-layout](<app/[locale]/layout.tsx>).
+Центральные ссылки для разных страниц — [headerNavigation.ts](<app/[locale]/widgets/siteHeader/model/headerNavigation.ts>).
 `widgets/siteFooter` — общий футер публичных страниц. [Карта главной](<app/[locale]/(home)/README.md>).
 
 ## Как называются блоки страницы интерьера
@@ -115,7 +115,7 @@ features, entities и shared; feature — entities и shared; entity — shared.
 | `designerAbout` — о дизайнере | Портрет Ирины и принципы её подхода | [DesignerAbout.tsx](<app/[locale]/widgets/designerAbout/ui/DesignerAbout.tsx>) |
 | `showroomTeaser` — превью шоурума | Блок с фотографией и переходом в шоурум | [ShowroomTeaser.tsx](<app/[locale]/widgets/showroomTeaser/ui/ShowroomTeaser.tsx>) |
 | `interiorContact` — контакты | Приглашение обсудить проект и форма | [InteriorContact.tsx](<app/[locale]/widgets/interiorContact/ui/InteriorContact.tsx>) |
-| `interiorFooter` — подвал | Нижняя навигация и имя дизайнера | [InteriorFooter.tsx](<app/[locale]/widgets/interiorFooter/ui/InteriorFooter.tsx>) |
+| `siteFooter` — подвал | Общая нижняя навигация, права и имя дизайнера | [SiteFooter.tsx](<app/[locale]/widgets/siteFooter/ui/SiteFooter.tsx>) |
 
 У формы и карточек есть собственные компоненты ниже по слоям:
 widget лишь собирает их в раздел.
@@ -125,8 +125,8 @@ widget лишь собирает их в раздел.
 | Задача | Где редактировать |
 | --- | --- |
 | Переставить или добавить блок страницы интерьера | [(pages)/interior/page.tsx](<app/[locale]/(pages)/interior/page.tsx>) |
-| Изменить подпись, описание, заголовок или текст кнопки | [messages/ru.json](messages/ru.json) и [messages/en.json](messages/en.json) |
-| Изменить ссылки в навбаре | [SiteHeader.tsx](<app/[locale]/widgets/siteHeader/ui/SiteHeader.tsx>) |
+| Изменить подпись, описание, заголовок или текст кнопки | [messages/ru.json](messages/ru.json), [messages/en.json](messages/en.json) и [messages/sr.json](messages/sr.json) |
+| Изменить ссылки в навбаре | [headerNavigation.ts](<app/[locale]/widgets/siteHeader/model/headerNavigation.ts>) |
 | Изменить переходы первого экрана | [interiorHero/model/actions.ts](<app/[locale]/widgets/interiorHero/model/actions.ts>) |
 | Заменить фотографию первого экрана | Импорт изображения в [InteriorHero.tsx](<app/[locale]/widgets/interiorHero/ui/InteriorHero.tsx>); изображения в `public/interior/` |
 | Заменить портрет | Импорт изображения в [DesignerAbout.tsx](<app/[locale]/widgets/designerAbout/ui/DesignerAbout.tsx>) |
@@ -149,6 +149,10 @@ widget лишь собирает их в раздел.
 | Добавить язык | [i18n/routing.ts](i18n/routing.ts) и новый `messages/<код>.json` |
 
 ## Переводы и изображения
+
+Блоки каждого проекта включаются и наполняются через `sections` в MongoDB.
+Редактор — `/ru/admin/projects`. [Конструктор, API и схема](prisma/SECTIONS.md).
+Проектные изображения выдаются как web-превью; [ограничения сохранения и их пределы](app/api/project-images/README.md).
 
 Все отображаемые тексты находятся в `messages/`. Названия разделов словаря совпадают
 с частями сайта: например, `interiorHero`, `featuredProjects`, `services`, `contactForm`.

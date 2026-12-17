@@ -19,7 +19,8 @@ export function NavLink({href, children, mobile = false, accented = false, onCli
     <Link
       href={href}
       className={`${styles.link} ${mobile ? styles.mobile : ''} ${accented ? styles.accented : ''}`}
-      aria-current={pathname === href ? 'page' : undefined}
+      aria-current={pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)) ? 'page' : undefined}
+      prefetch={false}
       onClick={onClick}
     >
       {children}

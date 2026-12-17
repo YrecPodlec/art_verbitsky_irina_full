@@ -4,8 +4,7 @@
 .section h2 em { display: block; color: var(--home-clay); font-style: normal; }
 .copy { padding-top: 2rem; max-width: 34rem; }
 .copy p { font-size: 1rem; line-height: 1.9; color: var(--color-text-secondary); }
-.copy a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-bottom: 1rem; margin-top: 1.5rem; border-bottom: .0625rem solid var(--color-border); font-size: 1rem; line-height: 1.7; overflow-wrap: anywhere; }
-.copy svg { width: 1.5rem; height: 1.5rem; flex: none; }
+.contacts { margin-top: 1.5rem; padding-bottom: 1.5rem; border-bottom: .0625rem solid var(--color-border); }
 .copy > span { display: block; margin-top: 1rem; font-size: .75rem; line-height: 1.8; color: var(--color-text-secondary); }
 @media (max-width: 60rem) { .section { gap: 3rem; } }
 @media (max-width: 40rem) { .section { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 3rem; } .copy { padding-top: 0; } }

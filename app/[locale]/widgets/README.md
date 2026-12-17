@@ -6,12 +6,11 @@ Widget собирает целый раздел из общих элементо
 
 | Папка | Название на странице | Подключение |
 | --- | --- | --- |
-| [homeHeader](homeHeader/README.md) | Своя фиксированная шапка | Главная и Art |
 | [homeIntro](homeIntro/README.md) | Авторский первый экран и портрет | Главная |
 | [homeDirections](homeDirections/README.md) | Прокручиваемый список направлений | Главная |
 | [homeAbout](homeAbout/README.md) | Знакомство | Главная |
 | [homeContact](homeContact/README.md) | Контакты | Главная |
-| [siteHeader](siteHeader/README.md) | Интерьерный фиксированный навбар | Только layout Interior |
+| [siteHeader](siteHeader/README.md) | Общий фиксированный навбар с разными центральными ссылками | Общий locale-layout, все страницы |
 | [interiorHero](interiorHero/README.md) | Приветственный экран | Interior |
 | [featuredProjects](featuredProjects/README.md) | Избранные проекты | Interior |
 | [interiorServices](interiorServices/README.md) | Услуги и стоимость | Interior |
@@ -30,7 +29,7 @@ Widget собирает целый раздел из общих элементо
 этого блока. Переводы берутся из `messages`; общие карточки — из entities,
 пользовательские действия — из features.
 
-`SiteHeader` и клиентская часть `HomeHeader` содержат меню и измерения. Остальные widgets
+`SiteHeader` содержит меню и измерения. Остальные widgets
 получают контент на сервере; интерактивные участки подключают отдельно.
 Не добавляй `'use client'` всему widget только ради одного переключателя.
 

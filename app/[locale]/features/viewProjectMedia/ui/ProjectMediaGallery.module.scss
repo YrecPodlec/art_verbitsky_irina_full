@@ -1,5 +1,5 @@
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
-.figure { min-width: 0; }
+.figure { min-width: 0; contain: layout style; }
 .grid > .figure:first-child { grid-column: 1 / -1; }
 // Вертикальная кладка сохраняет исходные пропорции и заполняет промежутки между кадрами.
 // Каждый figure неделим, поэтому подпись не уедет в соседнюю колонку.
@@ -15,13 +15,15 @@
 .number { position: absolute; top: 1rem; left: 1rem; padding: .25rem .5rem; border-radius: 1rem; background: #02130ec9; color: var(--color-paper); font: .75rem/1.5 var(--font-body); }
 .imageTitle { position: absolute; right: 4rem; left: 1rem; bottom: 1rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; color: var(--color-paper); text-align: left; font: .75rem/1.6 var(--font-body); }
 .expand { position: absolute; right: 1rem; bottom: 1rem; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; background: #02130ec9; color: var(--color-paper); border: .0625rem solid var(--color-border); font-size: 1.5rem; }
-.dialog { position: fixed; inset: 0; width: min(96vw, 100rem); max-width: 100%; max-height: 96dvh; margin: auto; padding: 1.5rem; border: .0625rem solid var(--color-border); background: var(--color-surface-deeper); color: var(--color-paper); overflow-y: auto; }
-.dialog::backdrop { background: #000e; backdrop-filter: blur(.5rem); }
+.dialog { position: fixed; inset: 0; width: min(96vw, 100rem); max-width: 100%; max-height: 96dvh; margin: auto; padding: 1.5rem; border: .0625rem solid var(--color-border); background: var(--color-surface-deeper); color: var(--color-paper); overflow-y: auto; opacity: 0; transform: scale(.985); transition: opacity var(--motion-standard) var(--motion-ease), transform var(--motion-standard) var(--motion-ease), overlay var(--motion-standard) allow-discrete, display var(--motion-standard) allow-discrete; }
+.dialog[open] { opacity: 1; transform: scale(1); }
+@starting-style { .dialog[open] { opacity: 0; transform: scale(.985); } }
+.dialog::backdrop { background: rgba(2, 19, 14, .92); opacity: 0; transition: opacity var(--motion-standard) var(--motion-ease), overlay var(--motion-standard) allow-discrete, display var(--motion-standard) allow-discrete; }
+.dialog[open]::backdrop { opacity: 1; }
+@starting-style { .dialog[open]::backdrop { opacity: 0; } }
 .viewerHeader { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
 .viewerHeader h2 { font: 400 1.5rem/1.2 var(--font-display); }
-.original { display: inline-flex; align-items: center; gap: .5rem; margin-left: auto; padding: .75rem; border: .0625rem solid var(--color-border); color: var(--color-accent-soft); font: .75rem/1.5 var(--font-body); }
-.original:hover { background: color-mix(in srgb, var(--color-green) 20%, transparent); border-color: var(--color-accent-soft); }
-.stage { position: relative; height: min(65dvh, 52rem); }
+.stage { position: relative; height: min(65dvh, 52rem); touch-action: pan-y pinch-zoom; }
 .fullImage { object-fit: contain; }
 .previous, .next { position: absolute; top: 50%; z-index: 1; transform: translateY(-50%); }
 .previous { left: .5rem; } .next { right: .5rem; }
@@ -32,5 +34,5 @@
 .thumbs img { display: block; width: 6rem; height: 4rem; object-fit: cover; }
 @media (max-width: 48rem) { .grid { gap: 1rem; } .masonry { columns: 2 8rem; column-gap: .75rem; } .masonry > .figure { margin-bottom: .75rem; } .dialog { padding: 1rem; } .stage { height: 55dvh; } }
 @media (max-width: 32rem) { .grid { grid-template-columns: 1fr; } }
-@media (max-width: 32rem) { .viewerHeader { flex-wrap: wrap; } .viewerHeader h2 { flex: 1; } .original { order: 3; width: 100%; justify-content: center; } }
+@media (max-width: 32rem) { .viewerHeader { flex-wrap: wrap; } .viewerHeader h2 { flex: 1; } }
 @media (hover: none) { .overlay { opacity: 1; background: none; } .number, .imageTitle { display: none; } .expand { right: .5rem; bottom: .5rem; width: 2rem; height: 2rem; font-size: 1.25rem; } }

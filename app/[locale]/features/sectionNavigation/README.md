@@ -37,11 +37,11 @@ Scroll и resize планируют один `requestAnimationFrame`, а `Resize
 
 Позицию остановки задаёт `scroll-padding-top` у html в `globals.css`:
 высота шапки + `--anchor-scroll-adjustment`, не ниже нуля.
-У Interior восстановлена прежняя поправка **-5rem**: вызов
-`useFixedHeaderOffset(headerRef, '-5rem')` в `widgets/siteHeader/ui/SiteHeader.tsx`.
+У Interior восстановлена прежняя поправка **-5rem**: значение `scrollAdjustment`
+в `widgets/siteHeader/model/headerNavigation.ts`, передаваемое в `useFixedHeaderOffset`.
 Главная сохраняет отдельную поправку +1rem. Изменение высоты шапки по-прежнему
 учитывается через ResizeObserver; после ухода со страницы её поправка очищается.
-Если нужна другая позиция Interior, меняй второй аргумент этого вызова.
+Если нужна другая позиция Interior, меняй значение в этой конфигурации.
 
 Проверь короткую и длинную страницу, раскрытие этапов, изменение ширины,
 переходы по точкам и возврат наверх.

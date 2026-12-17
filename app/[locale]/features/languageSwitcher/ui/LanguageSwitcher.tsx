@@ -7,16 +7,18 @@ import {Link, usePathname} from '@/i18n/navigation';
 import {routing} from '@/i18n/routing';
 import ruFlag from '@/app/[locale]/shared/assets/flags/ru.svg';
 import usFlag from '@/app/[locale]/shared/assets/flags/us.svg';
+import rsFlag from '@/app/[locale]/shared/assets/flags/rs.svg';
 import styles from './LanguageSwitcher.module.scss';
 
-const flags: Record<string, typeof ruFlag> = {ru: ruFlag, en: usFlag};
+const flags: Record<string, typeof ruFlag> = {ru: ruFlag, en: usFlag, sr: rsFlag};
 
-// Переключает язык на текущем маршруте; флаг — подсказка, код языка остаётся видимым текстом.
+// Переключает язык на текущем маршруте с сохранением query-параметров (например, фильтров галереи).
 export function LanguageSwitcher() {
   const t = useTranslations('siteHeader');
   const locale = useLocale();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [search, setSearch] = useState('');
   const rootRef = useRef<HTMLDivElement>(null);
   const listId = useId();
 
@@ -39,6 +41,18 @@ export function LanguageSwitcher() {
   }, [open]);
 
   const currentFlag = flags[locale];
+  const basePath = pathname || '/';
+  const targetHref = search ? `${basePath}${search}` : basePath;
+
+  function toggleMenu() {
+    setOpen((value) => {
+      const next = !value;
+      if (next && typeof window !== 'undefined') {
+        setSearch(window.location.search);
+      }
+      return next;
+    });
+  }
 
   return (
     <div className={styles.root} ref={rootRef}>
@@ -48,7 +62,7 @@ export function LanguageSwitcher() {
         aria-label={t('languageLabel', {locale: locale.toUpperCase()})}
         aria-expanded={open}
         aria-controls={listId}
-        onClick={() => setOpen((value) => !value)}
+        onClick={toggleMenu}
       >
         {currentFlag ? <Image className={styles.flag} src={currentFlag} alt="" width={32} height={24} /> : <span aria-hidden="true">🌐</span>}
         <span>{locale.toUpperCase()}</span>
@@ -58,7 +72,7 @@ export function LanguageSwitcher() {
         {routing.locales.map((option) => (
           <Link
             className={styles.option}
-            href={pathname || '/'}
+            href={targetHref}
             locale={option}
             lang={option}
             key={option}

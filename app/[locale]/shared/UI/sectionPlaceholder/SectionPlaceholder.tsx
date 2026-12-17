@@ -14,7 +14,7 @@ type SectionPlaceholderProps = {
 export function SectionPlaceholder({section, breadcrumbs}: SectionPlaceholderProps) {
   const t = useTranslations('siteHeader');
   return (
-    <main className={styles.page}>
+    <main id="main" className={styles.page}>
       {breadcrumbs}
       <p>{t('comingSoon')}</p>
       <h1>{t(section)}</h1>

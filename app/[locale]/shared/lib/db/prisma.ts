@@ -6,7 +6,7 @@ import {ProjectCategory} from '@/app/generated/prisma/enums';
 // В браузер этот модуль импортировать нельзя — это контролирует server-only.
 // При добавлении категории прежний dev-клиент ещё помнит старый enum.
 // Меняем экземпляр только при изменении справочника, не при каждом обновлении JSX.
-const schemaKey = Object.values(ProjectCategory).join('|');
+const schemaKey = `project-sections-v1|${Object.values(ProjectCategory).join('|')}`;
 const globalForPrisma = globalThis as unknown as {prisma?: PrismaClient; prismaSchemaKey?: string};
 export const prisma = globalForPrisma.prismaSchemaKey === schemaKey && globalForPrisma.prisma
   ? globalForPrisma.prisma

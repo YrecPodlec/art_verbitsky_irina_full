@@ -2,6 +2,7 @@
 
 import {useState, type FormEvent} from 'react';
 import type {ProjectType} from '@/app/generated/prisma/enums';
+import {readSectionFields} from '@/app/[locale]/entities/project/model/readSectionFields';
 
 type Result = {error?: string; field?: string; id?: string};
 
@@ -25,6 +26,7 @@ export function useProjectForm() {
       publicationStatus: value('publicationStatus'), featured: form.has('featured'),
       countryCode: value('countryCode').toUpperCase() || undefined, citySlug: value('citySlug') || undefined,
       areaM2: optionalNumber('areaM2'), year: optionalNumber('year'), coverMediaId: value('coverMediaId') || undefined,
+      sections: readSectionFields(form),
       media: images.map((id) => ({
         id, contentKey: value(`media.${id}.contentKey`), category: value(`media.${id}.category`),
         url: value(`media.${id}.url`), width: Number(value(`media.${id}.width`)), height: Number(value(`media.${id}.height`)),

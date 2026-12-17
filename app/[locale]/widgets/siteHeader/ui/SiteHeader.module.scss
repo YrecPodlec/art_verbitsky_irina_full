@@ -4,18 +4,16 @@
   top: 0;
   right: 0;
   left: 0;
-  z-index: 40;
-  display: flex;
+  z-index: 100;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
   gap: 1.5rem;
   padding: 1.5rem var(--header-gutter);
   box-shadow: inset 0 -1px 0 rgba(239, 191, 4, .32);
-  background: rgb(8 43 34 / 0.7);
-  backdrop-filter: blur(8px);
+  background: rgb(8 43 34 / 0.94);
   color: #f4f1e8;
-  font-family: 'InteriorSecond', Arial, sans-serif;
-  transition: padding var(--motion-standard) var(--motion-ease);
+  font-family: var(--font-body);
 }
 
 .brand {
@@ -37,9 +35,7 @@
   border: 1px solid #ba9d53;
   border-radius: 1.5rem 1.5rem 0 0;
   color: #efbf04;
-  font: 1.75rem/1 'InteriorMain', Georgia, serif;
-  transition: width var(--motion-standard) var(--motion-ease),
-    height var(--motion-standard) var(--motion-ease);
+  font: 1.75rem/1 var(--font-display);
 }
 
 .logoPlaceholder::after {
@@ -55,7 +51,6 @@
   letter-spacing: .105em;
   line-height: 1.4;
   white-space: nowrap;
-  transition: font-size var(--motion-standard) var(--motion-ease);
 }
 
 .brandName small {
@@ -82,6 +77,32 @@
   display: flex;
   align-items: center;
   gap: 1.5rem;
+  justify-self: end;
+}
+
+.contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 2.75rem;
+  padding: .5rem .75rem;
+  border: .0625rem solid #ba9d53;
+  color: #e5d399;
+  font-size: .75rem;
+  white-space: nowrap;
+  transition: background-color var(--motion-standard) var(--motion-ease);
+}
+
+.contact:hover,
+.contact:focus-visible {
+  background: rgb(130 170 130 / .16);
+}
+
+.contact svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
 }
 
 .menuButton {
@@ -94,6 +115,9 @@
   right: 0;
   left: 0;
   display: none;
+  max-height: calc(100dvh - var(--site-header-offset));
+  overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 1rem var(--header-gutter) 1.5rem;
   border-bottom: 1px solid rgba(239, 191, 4, .32);
   background: #082b22;
@@ -115,23 +139,12 @@
   transition-delay: 0s;
 }
 
-@media (max-width: 72rem) {
-  .header { gap: 1rem; padding-block: 1.25rem; }
-  .logoPlaceholder { width: 2.5rem; height: 3rem; font-size: 1.5rem; }
-  .brandName { font-size: 1rem; }
-  .desktopNav { gap: 1.5rem; font-size: .75rem; }
-  .actions { gap: 1rem; }
-}
+.mobileContacts { margin-top: 1rem; padding-top: 1rem; border-top: .0625rem solid var(--color-border); }
 
-@media (max-width: 62.5rem) {
-  .brandName { font-size: .75rem; }
-  .desktopNav { gap: 1rem; }
-  .actions { gap: .75rem; }
-}
-
-@media (max-width: 50rem) {
-  .desktopNav,
-  .desktopProfile { display: none; }
+// Меню сворачивается заранее, чтобы длинные переводы не теснили действия справа.
+@media (max-width: 80rem) {
+  .header { grid-template-columns: minmax(0, 1fr) auto; }
+  .desktopNav { display: none; }
 
   .menuButton {
     display: flex;
@@ -158,15 +171,29 @@
   .mobileMenu { display: grid; }
 }
 
+@media (max-width: 72rem) {
+  .header { gap: 1rem; padding-block: 1.25rem; }
+  .logoPlaceholder { width: 2.5rem; height: 3rem; font-size: 1.5rem; }
+  .brandName { font-size: 1rem; }
+  .actions { gap: 1rem; }
+}
+
+@media (max-width: 62.5rem) {
+  .brandName { font-size: .75rem; }
+  .actions { gap: .75rem; }
+}
+
+@media (max-width: 50rem) {
+  .header { --header-gutter: 1rem; gap: .5rem; }
+  .brandName { display: none; }
+  .actions { gap: .5rem; }
+  .contact { width: 2.75rem; padding: .5rem; }
+  .contact span { display: none; }
+}
+
 @media (max-width: 32.5rem) {
   .header { padding-block: 1rem; }
   .brand { gap: .5rem; }
   .logoPlaceholder { width: 2rem; height: 2.75rem; font-size: 1.25rem; }
-  .brandName { font-size: .75rem; letter-spacing: .07em; }
-  .brandName small { font-size: .5rem; letter-spacing: .25em; }
   .actions { gap: .75rem; }
-}
-
-@media (max-width: 22.5rem) {
-  .brandName { max-width: 6rem; white-space: normal; }
 }
