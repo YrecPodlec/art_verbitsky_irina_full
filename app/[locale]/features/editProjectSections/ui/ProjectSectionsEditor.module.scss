@@ -1,0 +1,9 @@
+.editor { margin-block: 2rem; padding: 2rem; border: .0625rem solid var(--color-border); background: var(--color-form-surface); font: 1rem/1.5 var(--font-body); }
+.editor h2 { margin-bottom: 1rem; font-size: 1.5rem; font-weight: 400; }
+.form, .fields { display: grid; gap: 1.5rem; min-width: 0; }
+.form { margin-top: 1.5rem; }
+.fields { border: 0; }
+.fields:disabled { opacity: .65; }
+.fields button { justify-self: start; }
+.editor > p { margin-top: 1rem; color: var(--color-text-secondary); }
+@media (max-width: 40rem) { .editor { padding: 1rem; } }

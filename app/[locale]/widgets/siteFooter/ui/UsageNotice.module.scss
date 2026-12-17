@@ -1,0 +1,13 @@
+.notice { max-width: 100rem; margin: 2rem auto 0; padding: 1.5rem; border: .0625rem solid #5b6260; border-radius: .5rem; background: #303634; color: #f1f3f2; }
+.heading { display: flex; align-items: center; gap: .75rem; margin-bottom: 1rem; }
+.heading > span { font: 1.75rem/1 var(--font-body); }
+.heading h2 { font: 400 1.25rem/1.5 var(--font-body); }
+.notice p { max-width: 80rem; font: 1rem/1.75 var(--font-body); }
+.rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; list-style: none; margin-block: 1.5rem; }
+.rules li { display: flex; align-items: center; gap: .75rem; padding: 1rem; border: .0625rem solid #69716d; border-radius: .25rem; background: #3b4240; font: 1rem/1.5 var(--font-body); }
+.rules svg { width: 2rem; height: 2rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.terms { color: #d5dcd8; }
+.permission { margin-top: .75rem; }
+.permission a { color: #f1f3f2; text-decoration: underline; text-underline-offset: .25rem; overflow-wrap: anywhere; }
+@media (max-width: 64rem) { .rules { grid-template-columns: 1fr; } }
+@media (max-width: 40rem) { .notice { padding: 1rem; } }

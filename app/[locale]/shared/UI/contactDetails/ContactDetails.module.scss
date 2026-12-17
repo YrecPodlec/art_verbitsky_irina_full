@@ -1,0 +1,8 @@
+.list { display: grid; gap: 1rem; min-width: 0; font-family: var(--font-body); text-align: left; }
+.list > div { min-width: 0; }
+.list dt { margin-bottom: .5rem; color: var(--color-text-secondary); font-size: .75rem; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase; }
+.list dd { margin: 0; color: var(--color-paper); font-size: 1rem; line-height: 1.75; }
+.list a { color: inherit; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .25rem; }
+.list a:hover, .list a:focus-visible { color: var(--color-accent-soft); }
+.list small { display: block; margin-top: .25rem; color: var(--color-text-secondary); font-size: .75rem; line-height: 1.5; }
+.inline { display: flex; flex-wrap: wrap; gap: 1.5rem 2rem; }

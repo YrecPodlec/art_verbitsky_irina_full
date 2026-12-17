@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-rs" viewBox="0 0 640 480">
+  <path fill="#c6363c" d="M0 0h640v160H0z"/>
+  <path fill="#0c4076" d="M0 160h640v160H0z"/>
+  <path fill="#fff" d="M0 320h640v160H0z"/>
+  <g transform="translate(185 240)">
+    <path fill="#c6363c" stroke="#edb92e" stroke-width="6" d="M-46-66h92v72c0 40-20 66-46 80-26-14-46-40-46-80z"/>
+    <path fill="#fff" d="M-9-46h18v98H-9zM-34-12h68v18h-68z"/>
+    <path fill="#edb92e" d="M-36-76h72l-10-22-14 10-12-16-12 16-14-10z"/>
+  </g>
+</svg>

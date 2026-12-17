@@ -1,0 +1,7 @@
+.list { display: grid; gap: 1rem; }
+.section { min-width: 0; padding: 1rem; border: .0625rem solid var(--color-border); }
+.section legend { padding-inline: .5rem; color: var(--color-accent-soft); }
+.section p { margin-block: 1rem .75rem; font: 1rem/1.5 var(--font-body); color: var(--color-text-secondary); }
+.images { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .75rem; }
+.choice { display: flex; align-items: center; gap: .75rem; font: 1rem/1.5 var(--font-body); overflow-wrap: anywhere; }
+.choice input { width: 1.25rem; height: 1.25rem; flex: none; accent-color: var(--color-gold); }

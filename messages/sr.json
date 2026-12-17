@@ -1,0 +1,1656 @@
+{
+  "home": {
+    "metaTitle": "Irina Verbitsky — prostori i umetnost",
+    "metaDescription": "Irina Verbitsky. Prostori i umetnost u kojima ostaje mesta za vas.",
+    "skip": "Pređi na sadržaj",
+    "header": {
+      "brand": "IRINA VERBITSKY",
+      "caption": "PROSTORI I UMETNOST",
+      "brandLabel": "Irina Verbitsky — početna",
+      "navigation": "Glavna navigacija",
+      "directions": "Pravci",
+      "about": "O Irini",
+      "contact": "Kontakt",
+      "write": "Pišite mi",
+      "openMenu": "Otvori meni",
+      "closeMenu": "Zatvori meni"
+    },
+    "intro": {
+      "eyebrow": "LIČNI SVET IRINE VERBICKE",
+      "titleOne": "Umetnost da se",
+      "titleTwo": "osećate",
+      "titleThree": "kod kuće.",
+      "description": "Kroz prostor, boju i formu. Stvaram ono što postaje deo vašeg života — i što zaista osećate kao svoje.",
+      "choose": "Izaberite pravac",
+      "portraitAlt": "Irina Verbitsky",
+      "portraitCopy": "Različite strane stvaralaštva.\nJedan pažljiv pogled.",
+      "meet": "Upoznajmo se",
+      "closing": "RAZLIČITE STRANE. JEDAN PAŽLJIV POGLED."
+    },
+    "directions": {
+      "heading": "IZABERITE ODAKLE POČINJEMO",
+      "count": "{count, plural, one {# pravac} few {# pravca} other {# pravaca}}",
+      "scrollHint": "Skrolujte unutar ovog panela da istražite pravce.",
+      "scrollLabel": "Lista pravaca sajta sa skrolovanjem",
+      "items": {
+        "interior": {
+          "code": "ENTERIJER",
+          "tag": "PROSTORI ZA ŽIVOT",
+          "kicker": "MESTO GDE STE KOD KUĆE",
+          "title": "Dizajn enterijera",
+          "description": "Od osećaja do prostora. Od ideje do vaše priče.",
+          "action": "Uđite u svet enterijera",
+          "imageAlt": "Topla dnevna soba sa prirodnim materijalima"
+        },
+        "art": {
+          "code": "UMETNOST",
+          "tag": "BOJA. FORMA. OSEĆAJ.",
+          "kicker": "VIŠE OD ONOGA ŠTO REČI MOGU REĆI",
+          "title": "Umetnost",
+          "description": "Slike kojima počinje lični razgovor.",
+          "action": "Istražite ovaj pravac",
+          "imageAlt": "Apstraktna kompozicija u tonovima terakote, peska i masline — vizuelna studija za odeljak umetnosti",
+          "note": "Slika za odeljak Umetnost je vizuelna studija na razmatranju."
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "NEKOLIKO REČI O MENI",
+      "titleOne": "U središtu —",
+      "titleTwo": "čovek.",
+      "lead": "Za mene stvaralaštvo ne počinje lepom slikom, već pažnjom.",
+      "body": "Prema načinu na koji živite. Prema onome što primećujete. Prema onome što vam pomaže da budete svoji. Enterijeri i umetnost su različiti načini da govorimo o istom: o ličnom, bliskom i stvarnom.",
+      "note": "Ovaj uvod je radni tekst za prototip. Ovde će se pojaviti Irinina lična priča.",
+      "action": "Razgovarajmo"
+    },
+    "contact": {
+      "eyebrow": "POČETAK DOBRE PRIČE",
+      "titleOne": "Šta vam je",
+      "titleTwo": "blisko?",
+      "body": "Ispričajte mi svoju ideju. Prostor, umetničko delo ili samo osećaj — to je odličan početak.",
+      "format": "Lično pismo. Miran razgovor bez žurbe."
+    },
+    "artPreview": {
+      "title": "Drugi jezik osećanja.",
+      "description": "Ovo će postati poseban odeljak za Irinine radove. Za sada je to vizuelna studija: originalna dela, opisi i poseban dizajn biće dodati nakon dogovora.",
+      "imageAlt": "Vizuelna studija za odeljak Umetnost",
+      "note": "Slika za odeljak Umetnost je vizuelna studija na razmatranju.",
+      "action": "Razgovarajmo o ideji",
+      "back": "← Nazad na početnu"
+    }
+  },
+  "contacts": {
+    "email": "E-pošta",
+    "phone": "Telefon",
+    "phonePending": "Pun broj telefona biće naknadno potvrđen"
+  },
+  "siteFooter": {
+    "rights": {
+      "title": "Materijali su zaštićeni autorskim pravom",
+      "ownership": "Autorski projekti, vizuelizacije, crteži, fotografije i tekstovi Irine Verbicke predstavljaju njenu intelektualnu svojinu. Ostali materijali pripadaju njihovim nosiocima prava.",
+      "noDownload": "Zabranjeno preuzimanje i kopiranje",
+      "noAttributionTheft": "Ne prisvajati autorstvo",
+      "noCommercial": "Zabranjena komercijalna upotreba",
+      "terms": "Preuzimanje, kopiranje, ponovno objavljivanje i komercijalna upotreba zahtevaju pisanu saglasnost nosioca prava, osim kada je zakonom drugačije predviđeno. Navođenje autora ne zamenjuje dozvolu za korišćenje materijala.",
+      "permission": "Za dozvolu za korišćenje materijala:"
+    },
+    "motto": "Prostor.\nUmetnost. Vi.",
+    "directionsLabel": "Pravci",
+    "exploreLabel": "Odeljci",
+    "about": "O Irini",
+    "gallery": "Projekti",
+    "journal": "Članci",
+    "showroom": "3D showroom",
+    "invitation": "Vaša priča\npočinje ovde.",
+    "caption": "PROSTORI I UMETNOST",
+    "home": "Početna"
+  },
+  "gallery": {
+    "metaTitle": "Galerija projekata — Irina Verbitsky",
+    "metaDescription": "Stambeni i poslovni enterijeri. Istražite projekte, vizuelizacije i priče koje stoje iza njih.",
+    "eyebrow": "KOLEKCIJA PROSTORA",
+    "title": "Priče u kojima<br></br><accent>želite da živite.</accent>",
+    "description": "Arhitektura svakodnevnog života. Od celine do najsitnijeg detalja.",
+    "imageAlt": "Atmosfera portfolija enterijera",
+    "explore": "Pogledajte projekte",
+    "catalogLabel": "Kolekcija projekata",
+    "catalogNote": "Svaki prostor ima svoju priču",
+    "results": "Prikazano {from}–{to} od {total}",
+    "emptyTitle": "Ovde za sada nema projekata",
+    "emptyDescription": "Pokušajte sa drugom pretragom ili poništite filtere. Novi projekti će se pojaviti nakon objavljivanja.",
+    "reset": "Poništi filtere",
+    "unavailableTitle": "Projekti su privremeno nedostupni",
+    "unavailableDescription": "Nije bilo moguće učitati kolekciju iz baze podataka. Pokušajte ponovo za trenutak.",
+    "retry": "Pokušaj ponovo",
+    "loading": "Pripremamo kolekciju…",
+    "pagination": "Stranice kolekcije",
+    "page": "Strana {current} od {total}",
+    "previous": "Prethodni projekti",
+    "next": "Sledeći projekti",
+    "filters": {
+      "type": "Tip prostora",
+      "allProjects": "Svi projekti",
+      "category": "Kategorija",
+      "allCategories": "Sve kategorije",
+      "country": "Država",
+      "allCountries": "Sve države",
+      "searchLabel": "Pretraga kolekcije",
+      "searchPlaceholder": "Naziv, grad, atmosfera…",
+      "search": "Pretraži",
+      "pending": "Ažuriramo kolekciju…"
+    }
+  },
+  "portfolioInvitation": {
+    "eyebrow": "OD INSPIRACIJE DO VAŠEG PROSTORA",
+    "title": "Da započnemo novu <accent>priču?</accent>",
+    "action": "Razgovarajmo o enterijeru",
+    "signature": "PRIRODA. ARHITEKTURA. VI."
+  },
+  "projectCase": {
+    "metaTitle": "{name} — projekat Irine Verbicke",
+    "navigation": "Odeljci projekta",
+    "contents": "UNUTAR PRIČE",
+    "sectionLabel": "PRIČA PROJEKTA",
+    "discuss": "Razgovarajmo o sličnom projektu",
+    "back": "Svi projekti",
+    "viewImages": "Pogledaj kadrove · {count}",
+    "pending": "Biće precizirano",
+    "areaValue": "{value} m²",
+    "facts": {
+      "category": "Tip prostora",
+      "location": "Lokacija",
+      "area": "Površina",
+      "year": "Godina projekta"
+    },
+    "storyPlaceholder": "Ovde će se pojaviti potpuna priča o projektu: od prvog razgovora i početne ideje do rešenja koja su oblikovala prostor.",
+    "materialsPending": "Ovaj odeljak je spreman. Materijali će se pojaviti čim budu dodati projektu, bez promene strukture stranice.",
+    "notFoundTitle": "Projekat nije pronađen",
+    "notFoundDescription": "Link je možda promenjen ili projekat još nije objavljen. Pogledajte druge priče u galeriji.",
+    "unavailableTitle": "Nismo mogli da otvorimo projekat",
+    "unavailableDescription": "Baza podataka je privremeno nedostupna. Pokušajte ponovo da otvorite projekat.",
+    "retry": "Pokušaj ponovo",
+    "sections": {
+      "request": {
+        "title": "Zadatak i priča",
+        "body": "Budući opis projekta, želja klijenta i svakodnevnog života u prostoru."
+      },
+      "before": {
+        "title": "Polazna tačka",
+        "body": "Ovaj odeljak prikazuje prvobitni prostor, njegove karakteristike i ograničenja koja su usmerila rad.",
+        "empty": "Pre početka priče"
+      },
+      "layout": {
+        "title": "Prostorno rešenje",
+        "body": "Mesto za objašnjenje osnove: veze između prostorija, kretanje kroz prostor i funkcionalne zone.",
+        "empty": "Plan je u pripremi"
+      },
+      "concept": {
+        "title": "Koncept i rešenja",
+        "body": "Materijali, boje, svetlo i predmeti. Ovde objašnjavamo kako se pojedinačne odluke spajaju u jedinstven enterijer.",
+        "empty": "Koncept u detaljima"
+      },
+      "visuals": {
+        "title": "Vizuelizacije",
+        "body": "Pogledajte prostor iz različitih uglova. Izaberite kadar za uvećani prikaz.",
+        "empty": "Vizuelizacije uskoro stižu"
+      },
+      "documents": {
+        "title": "Izvođački crteži",
+        "body": "Ovde će se nalaziti crteži, razvijeni zidovi, detalji i spojevi koji pomažu da se ideja pretvori u izveden prostor.",
+        "empty": "Mesto za dokumentaciju"
+      },
+      "result": {
+        "title": "Realizacija i rezultat",
+        "body": "Ovaj odeljak je rezervisan za fotografije završenog enterijera i priču o rezultatu. Vizuelizacije ne zamenjuju fotografije izvedenog prostora.",
+        "empty": "Priča se nastavlja"
+      }
+    },
+    "viewer": {
+      "open": "Otvori sliku",
+      "close": "Zatvori prikaz",
+      "previous": "Prethodna slika",
+      "next": "Sledeća slika",
+      "thumbnails": "Izaberite sliku",
+      "select": "Prikaži sliku"
+    }
+  },
+  "projectAdmin": {
+    "createTitle": "Dodaj novi projekat",
+    "sectionsTitle": "Odeljci stranice projekta",
+    "sectionsHint": "Uključite odeljke i dodelite im slike. Tekst ostaje u messages. Dokumentacija i realizacija su inicijalno isključene.",
+    "sectionEnabled": "Prikaži odeljak",
+    "sectionImages": "Izaberite slike ovog odeljka iz biblioteke projekta:",
+    "noSectionImages": "Slike mogu biti dodeljene kasnije. Odeljak može sadržati i samo tekst.",
+    "editSectionsTitle": "Izmeni odeljke postojećeg projekta",
+    "editSectionsHint": "Unesite MongoDB ID dokumenta i pristupni ključ. Menjaju se samo vidljivost odeljaka i raspored slika.",
+    "projectId": "MongoDB ID projekta",
+    "loadProject": "Učitaj podešavanja",
+    "saveSections": "Sačuvaj odeljke",
+    "sectionsSaved": "Podešavanja odeljaka su sačuvana.",
+    "title": "Upravljanje projektima",
+    "description": "Unesite podatke o projektu. Tekst i prevodi ostaju u messages, slike u Blob skladištu.",
+    "notice": "Otvaranje ove forme ništa ne čuva. Zapis se kreira tek po slanju. Projekti se podrazumevano čuvaju kao nacrti.",
+    "accessHint": "Unesite PROJECT_ADMIN_TOKEN iz serverskog okruženja. Ovaj privremeni ključ za upis nije lozinka za MongoDB.",
+    "fields": {
+      "adminToken": "Pristupni ključ za upravljanje projektima",
+      "slug": "Slug — budući deo adrese projekta",
+      "contentKey": "Ključ prevoda u messages.projects",
+      "type": "Tip projekta",
+      "category": "Kategorija projekta",
+      "countryCode": "Kod države, npr. RS ili US",
+      "citySlug": "Kod grada, npr. belgrade ili miami",
+      "areaM2": "Površina, m²",
+      "year": "Godina projekta",
+      "publicationStatus": "Status objave",
+      "featured": "Uključi u izdvojene projekte",
+      "coverMediaId": "Naslovna slika"
+    },
+    "statuses": {
+      "draft": "Nacrt",
+      "published": "Objavljeno"
+    },
+    "mediaTitle": "Slike projekta",
+    "mediaHint": "Nalepite postojeći URL fajla. Unesite stvarne dimenzije u pikselima i ključ alt prevoda. Forma ne otprema fajlove. Objavljivanje zahteva naslovnu sliku i prevode na svim jezicima.",
+    "mediaFields": {
+      "contentKey": "Ključ opisa u media, npr. cover",
+      "category": "Kategorija slike",
+      "url": "URL slike ili putanja /projects/...",
+      "width": "Širina fajla, px",
+      "height": "Visina fajla, px"
+    },
+    "mediaCategories": {
+      "visualization": "Vizuelizacija",
+      "drawing": "Crtež",
+      "concept": "Koncept",
+      "photo": "Fotografija"
+    },
+    "image": "Slika",
+    "addImage": "Dodaj polja slike",
+    "removeImage": "Ukloni sliku iz forme",
+    "firstImage": "Prva slika",
+    "submit": "Sačuvaj projekat",
+    "saving": "Čuvanje…",
+    "success": "Projekat je sačuvan. ID:",
+    "errors": {
+      "ADMIN_NOT_CONFIGURED": "Kreiranje je isključeno: podesite PROJECT_ADMIN_TOKEN na serveru (najmanje 32 karaktera).",
+      "UNAUTHORIZED": "Neispravan pristupni ključ.",
+      "FORBIDDEN": "Zahtevi sa drugog sajta nisu dozvoljeni.",
+      "INVALID_PROJECT_INPUT": "Proverite ovo polje. Objavljivanje takođe zahteva prevode i slike.",
+      "PROJECT_EXISTS": "Projekat sa ovim slug-om ili ključem prevoda već postoji.",
+      "PROJECT_NOT_FOUND": "Projekat sa ovim ID-om nije pronađen.",
+      "PROJECT_CHANGED": "Projekat je u međuvremenu izmenjen. Ponovo učitajte podešavanja pre čuvanja.",
+      "DATABASE_UNAVAILABLE": "Projekat nije mogao biti sačuvan. Proverite vezu sa MongoDB bazom.",
+      "INVALID_JSON": "Neispravan format zahteva.",
+      "PAYLOAD_TOO_LARGE": "Zahtev je prevelik. Šaljite linkove ka slikama, ne same fajlove.",
+      "UNSUPPORTED_MEDIA_TYPE": "API prihvata isključivo JSON podatke.",
+      "NETWORK_ERROR": "Server nije odgovorio. Proverite bazu pre ponovnog slanja: zapis je možda već sačuvan.",
+      "UNKNOWN": "Zahtev nije mogao biti izvršen."
+    }
+  },
+  "services": {
+    "eyebrow": "USLUGE I CENE",
+    "sectionIndex": "02 / VAŠ OBIM",
+    "title": "Od prve skice<br></br><accent>do vašeg ličnog sveta.</accent>",
+    "description": "Izaberite nivo razrade.<br></br>Pomoći ćemo vam da odredite<br></br>šta je vašem prostoru potrebno.",
+    "price": "Po dogovoru",
+    "unit": "obračun u €/m²",
+    "remote": "Saradnja na daljinu. Izlazak na teren i podrška na objektu dogovaraju se posebno.",
+    "choose": "Izaberi",
+    "variantGroup": "Varijanta paketa",
+    "fineprint": "Cene u €/m² i konačan sastav paketa dogovaraju se individualno. Ovaj preliminarni pregled pomaže u izboru pravca.",
+    "options": {
+      "undecided": "Pomozite mi da izaberem",
+      "basic": "Basic",
+      "basicDrawings": "Basic sa razvijenim zidovima",
+      "standard": "Standard",
+      "standardPlus": "Standard Plus",
+      "premium": "Premium",
+      "premiumPlus": "Premium Plus",
+      "therapy": "Terapeutski dizajn",
+      "consultation": "Konsultacija za dizajn",
+      "therapyConsultation": "Konsultacija za terapeutski dizajn",
+      "showroom": "Izbor iz showroom-a"
+    },
+    "packages": {
+      "basic": {
+        "tag": "OSNOVA VAŠE IDEJE",
+        "intro": "Istražite mogućnosti svog prostora i postavite jasan pravac.",
+        "extraLabel": "+ Razvijeni zidovi"
+      },
+      "standard": {
+        "tag": "IDEJA U DETALJIMA",
+        "intro": "Kreirajte usaglašenu viziju svog budućeg enterijera.",
+        "extraLabel": "+ Plus"
+      },
+      "premium": {
+        "tag": "CELOVIT PROSTOR",
+        "intro": "Osmislite enterijer kao zaokruženu priču o načinu na koji živite.",
+        "extraLabel": "+ Plus"
+      }
+    },
+    "variants": {
+      "basic": {
+        "items": [
+          "Upoznavanje i projektni zadatak",
+          "Početni koncept dizajna",
+          "Preliminarni plan prostora"
+        ],
+        "difference": "Početno istraživanje vaše ideje."
+      },
+      "basicDrawings": {
+        "items": [
+          "Sve iz Basic paketa",
+          "Razvijeni izgledi zidova",
+          "Više detalja za usaglašavanje dizajna"
+        ],
+        "difference": "Dodaje razvijene zidove u Basic paket."
+      },
+      "standard": {
+        "items": [
+          "Razrada početnog koncepta",
+          "Vizuelno usaglašavanje dizajnerskih odluka",
+          "Radni materijali u dogovorenom obimu"
+        ],
+        "difference": "Detaljnija razrada izabranog pravca."
+      },
+      "standardPlus": {
+        "items": [
+          "Sve iz Standard paketa",
+          "Dodatna razrada detalja",
+          "Materijali prilagođeni vašem projektu"
+        ],
+        "difference": "Prošireni obim dokumentacije, po dogovoru."
+      },
+      "premium": {
+        "items": [
+          "Prostorno planiranje",
+          "Kompletan koncept enterijera",
+          "Dokumentacija u dogovorenom obimu"
+        ],
+        "difference": "Raspored i koncept razvijaju se kao jedinstven sistem."
+      },
+      "premiumPlus": {
+        "items": [
+          "Sve iz Premium paketa",
+          "3D vizuelizacija enterijera",
+          "Osnova za terapeutski dizajn"
+        ],
+        "difference": "Dodaje 3D vizuelizaciju u Premium paket."
+      }
+    },
+    "therapy": {
+      "eyebrow": "LIČNI PRISTUP",
+      "title": "Enterijer koji<br></br>počinje <accent>od vas.</accent>",
+      "description": "Terapeutski dizajn nadovezuje se na Premium Plus istraživanjem vaših potreba, navika i čulnih sklonosti. Svetlost, materijali i svakodnevni ritam spajaju se u lični prostor mira i udobnosti.",
+      "note": "Bez tvrdnji o medicinskom ili terapijskom dejstvu.",
+      "price": "Cena<br></br>po dogovoru",
+      "action": "Razgovarajmo o pristupu"
+    },
+    "consultations": {
+      "title": "Da počnemo od razgovora?",
+      "therapy": "O terapeutskom dizajnu"
+    }
+  },
+  "workProcess": {
+    "eyebrow": "KAKO RADIMO",
+    "sectionIndex": "03 / OD IDEJE DO PROSTORA",
+    "title": "Osmišljeno.<br></br>Usaglašeno.<br></br><accent>Ostvareno.</accent>",
+    "description": "U svakom koraku znate šta se dešava<br></br>— i šta sledi dalje.",
+    "planCaption": "SKICA / DEMONSTRACIONI PLAN",
+    "planAlt": "Plan rasporeda nameštaja sa prikazom spavaće sobe, dnevne sobe, kuhinje, balkona i pomoćnih prostorija",
+    "action": "Razgovarajmo o vašem projektu",
+    "whatWeDo": "ŠTA RADIMO",
+    "whatYouGet": "ŠTA DOBIJATE",
+    "exampleLabel": "PRIMER REZULTATA · OKVIR",
+    "fineprint": "Faze zavise od izabranog paketa. Izlazak na teren, autorski nadzor i opremanje dogovaraju se posebno; lično prisustvo nije zagarantovano za međunarodne projekte.",
+    "steps": {
+      "sketch": {
+        "name": "Idejno rešenje",
+        "do": "Dogovaramo uslove i ciljeve, prikupljamo informacije, popunjavamo upitnik i projektni zadatak.",
+        "get": "Koncept-knjižicu, snimak postojećeg stanja i plan rasporeda nameštaja.",
+        "example": "Upitnik → osnova → koncept-knjižica"
+      },
+      "visual": {
+        "name": "Vizuelno usaglašavanje",
+        "do": "Usaglašavamo materijale, paletu boja, rasvetu i opšti karakter prostora.",
+        "get": "Kolaže raspoloženja (mood board) ili 3D vizuelizacije, u zavisnosti od paketa.",
+        "example": "Materijali → mood board → vizuelizacija"
+      },
+      "documents": {
+        "name": "Crteži i dokumentacija",
+        "do": "Prevodimo usvojeni dizajn u precizne radne materijale za izvođenje.",
+        "get": "Crteže i razvijene zidove u okviru izabranog paketa.",
+        "example": "Osnove → razvijeni zidovi → detalji"
+      },
+      "supervision": {
+        "name": "Autorski nadzor",
+        "do": "Dogovaramo format podrške i proveravamo dizajnerske odluke tokom izvođenja radova.",
+        "get": "Povratne informacije tokom realizacije u dogovorenom obimu. Terenski obilasci nisu dostupni u svim regionima.",
+        "example": "Pitanje sa gradilišta → provera → rešenje"
+      },
+      "procurement": {
+        "name": "Opremanje",
+        "do": "Biramo i usaglašavamo nameštaj, materijale, tekstil i ostale elemente.",
+        "get": "Selekcije i specifikacije u dogovorenom obimu. Dostupnost i cene proveravaju se posebno.",
+        "example": "Izbor → potvrda → specifikacija"
+      }
+    }
+  },
+  "designerAbout": {
+    "eyebrow": "PRISTUP DIZAJNU",
+    "sectionIndex": "04 / OBRAZOVANJE I PRINCIPI",
+    "imageAlt": "Irina Verbitsky",
+    "name": "IRINA<br></br>VERBITSKY",
+    "role": "DIZAJNER ENTERIJERA",
+    "greeting": "IRINA VERBITSKY · DIZAJNER ENTERIJERA",
+    "title": "Dizajn počinje<br></br>promišljenim<br></br><accent>odlukama.</accent>",
+    "description": "Ja sam Irina Verbicka. Projektujem stambene i poslovne enterijere, posmatrajući raspored, svetlost, materijale i detalje u odnosu na namenu prostora i svakodnevni život ljudi u njemu.",
+    "philosophy": "Moj rad se oslanja na salutogeni i biofilni dizajn. Ovi pristupi pomažu da prostor dobije jasnu logiku, udobnost u svakodnevnom korišćenju i prirodnu povezanost sa okruženjem.",
+    "principles": {
+      "education": {
+        "title": "Master diploma",
+        "description": "Master studije čine moju akademsku osnovu. U praksi spajam teorijsko znanje sa analizom osnova, materijala i načina na koji se prostor koristi."
+      },
+      "salutogenic": {
+        "title": "Salutogeni pristup",
+        "description": "Stvaram prostore koji su jasni, intuitivni i prijatni za korišćenje, uzimajući u obzir raspored, svetlost i dnevne rutine. Lične navike i značenja čine enterijer ne samo funkcionalnim, već i zaista vašim."
+      },
+      "biophilic": {
+        "title": "Biofilni pristup",
+        "description": "Povezujem enterijer sa prirodom kroz dnevnu svetlost, biljke, prirodne materijale, boje i teksture. Cilj nije samo dodavanje zelenila, već skladno uklapanje tih elemenata u arhitekturu i karakter prostora."
+      }
+    },
+    "action": "Više o ovim pristupima"
+  },
+  "showroomTeaser": {
+    "eyebrow": "3D SHOWROOM",
+    "sectionIndex": "05 / ISPROBAJTE SAMI",
+    "imageAlt": "Enterijer koji najavljuje budući 3D showroom",
+    "intro": "OD INSPIRACIJE DO IZBORA",
+    "title": "Zamislite.<br></br>Kombinujte.<br></br><accent>Osetite.</accent>",
+    "description": "Birajte nameštaj u prostoru svoje sobe.<br></br>Sačuvajte ideju i pošaljite je na pregled.",
+    "action": "Otvorite showroom",
+    "note": "Showroom je u pripremi. Interaktivne mogućnosti biće dostupne uskoro."
+  },
+  "interiorContact": {
+    "eyebrow": "ZAPOČNIMO VAŠU PRIČU",
+    "sectionIndex": "06 / KONTAKT",
+    "title": "Kakav će biti<br></br><accent>vaš prostor?</accent>",
+    "description": "Ispričajte mi kakav prostor zamišljate. Čak i ako je za sada to samo osećaj.",
+    "formatLabel": "NAČIN KOMUNIKACIJE KOJI VAM ODGOVARA",
+    "format": "Poruke ili video poziv",
+    "locationLabel": "LOKACIJA PROJEKTA",
+    "location": "Napišite vaš grad — dogovorićemo format saradnje"
+  },
+  "contactForm": {
+    "caption": "ISPRIČAJTE MI O SVOM PROJEKTU",
+    "name": {
+      "label": "Vaše ime",
+      "placeholder": "Kako da vam se obratim?"
+    },
+    "email": {
+      "label": "E-pošta",
+      "placeholder": "vi@primer.com"
+    },
+    "location": {
+      "label": "Država i grad",
+      "placeholder": "Gde se nalazi objekat?"
+    },
+    "area": {
+      "label": "Površina, m²",
+      "placeholder": "Okvirna površina"
+    },
+    "spaceType": {
+      "label": "Tip prostora",
+      "options": {
+        "apartment": "Stan",
+        "house": "Kuća",
+        "commercial": "Poslovni prostor",
+        "other": "Drugo"
+      }
+    },
+    "service": "Usluga",
+    "message": {
+      "label": "Šta zamišljate?",
+      "placeholder": "Nekoliko reči o vašem prostoru i željama"
+    },
+    "video": "Rado bih počeo/la video pozivom",
+    "demoNotice": "Demonstraciona forma. Vaši podaci se ne šalju i ne čuvaju.",
+    "submit": "Razgovarajmo o projektu",
+    "enableJavaScript": "Omogućite JavaScript da isprobate demonstracionu formu.",
+    "preview": {
+      "caption": "PRIKAZ POTVRDE",
+      "title": "Prvi korak ka vašem prostoru.",
+      "description": "Kada slanje bude povezano, Irina će primiti vaš opis, pregledati detalje i odgovoriti putem vaših kontakt podataka.",
+      "notice": "Ovo je demonstracija: zahtev nije poslat.",
+      "back": "Nazad na formu"
+    }
+  },
+  "interiorFooter": {
+    "motto": "Priroda. Arhitektura.<br></br>Vaš način života.",
+    "navigation": "Navigacija u podnožju",
+    "discuss": "Razgovarajmo o projektu",
+    "invitation": "Stvorimo nešto<br></br>zaista vaše.",
+    "caption": "DIZAJN ENTERIJERA · DIZAJN KONCEPT",
+    "legalNote": "Kontakt i pravni podaci biće dodati nakon potvrde."
+  },
+  "sectionNavigation": {
+    "label": "Navigacija po odeljcima stranice",
+    "backToTop": "Na vrh stranice",
+    "beginning": "Početak",
+    "projects": "Projekti",
+    "services": "Usluge",
+    "process": "Proces",
+    "approach": "Pristup dizajnu",
+    "showroom": "Showroom",
+    "contacts": "Kontakt"
+  },
+  "featuredProjects": {
+    "eyebrow": "IZDVOJENI PROJEKTI",
+    "sectionIndex": "01 / PORTFOLIO",
+    "title": "Svaki prostor ima<br></br><accent>svoj karakter.</accent>",
+    "description": "Različiti gradovi. Različite priče.<br></br>Ista pažnja prema tome kako želite da živite.",
+    "gallery": "Pogledaj sve projekte",
+    "closing": "Od prvog utiska do vaše lične priče.",
+    "chooseService": "Izaberite format rada",
+    "showroom": "Otvorite 3D showroom",
+    "empty": "Projekti će se uskoro pojaviti u ovom izboru.",
+    "unavailable": "Nije bilo moguće učitati projekte. Pokušajte da osvežite stranicu kasnije."
+  },
+  "projectClassification": {
+    "types": {
+      "residential": "Stambeni",
+      "commercial": "Poslovni"
+    },
+    "categories": {
+      "house": "Kuća",
+      "apartment": "Stan",
+      "hotel": "Hotel",
+      "cafe": "Kafić",
+      "office": "Kancelarija"
+    },
+    "errors": {
+      "invalidClassification": "Izaberite kategoriju koja odgovara tipu projekta."
+    }
+  },
+  "projects": {
+    "miami": {
+      "name": "Majami",
+      "country": "SAD",
+      "city": "MAJAMI",
+      "summary": "Priroda unutar prostora",
+      "description": "Stambeni enterijer u Majamiju: svetlost, prirodni tonovi i pažnja prema svakodnevnom životu. Vizuelizacije otkrivaju prostor od opšte kompozicije do pojedinačnih detalja.",
+      "story": "Ovo je uvodni tekst za stranicu projekta. Ovde će se pojaviti priča dizajnerke: početni zahtev, razvoj ideje i razlozi za izbor materijala i rešenja.",
+      "spaceType": "Kuća",
+      "imageAlt": "Prikaz projekta Majami",
+      "media": {
+        "cover": {
+          "alt": "Prikaz projekta Majami",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija trpezarije projekta Majami sa okruglim stolom i visećim lusterom",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija trpezarije projekta Majami pored prozora i novogodišnje jelke",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija zone kamina projekta Majami pored stepeništa",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija dnevne sobe projekta Majami sa sofom i zonom kamina",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija otvorene kuhinje i dnevne sobe projekta Majami",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija dnevne sobe projekta Majami sa tamnom sofom i mermernim zidom",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija dnevne sobe projekta Majami sa sobnim drvetom i panoramskim prozorima",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Drugi ugao dnevne sobe projekta Majami sa sobnim drvetom i sivom sofom",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija stepeništa projekta Majami sa staklenom ogradom",
+          "caption": ""
+        }
+      }
+    },
+    "dubai": {
+      "name": "Dubai",
+      "country": "UAE",
+      "city": "Dubai",
+      "summary": "Svetlost, tekstura i geometrija",
+      "description": "Dubai: svetlost, tekstura i geometrija. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Dubai, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 1",
+          "caption": ""
+        },
+        "image2_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 2",
+          "caption": ""
+        },
+        "image3_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 3",
+          "caption": ""
+        },
+        "image4_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 4",
+          "caption": ""
+        },
+        "image5_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 5",
+          "caption": ""
+        },
+        "image6_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 6",
+          "caption": ""
+        },
+        "image7_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 7",
+          "caption": ""
+        },
+        "image8_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 8",
+          "caption": ""
+        },
+        "image9_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 9",
+          "caption": ""
+        },
+        "image10_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 10",
+          "caption": ""
+        },
+        "image11_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 11",
+          "caption": ""
+        },
+        "image12_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 12",
+          "caption": ""
+        },
+        "image13_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 13",
+          "caption": ""
+        },
+        "image14_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 14",
+          "caption": ""
+        },
+        "image15_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 15",
+          "caption": ""
+        },
+        "image16_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 16",
+          "caption": ""
+        },
+        "image17_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 17",
+          "caption": ""
+        },
+        "image18_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 18",
+          "caption": ""
+        },
+        "image19_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 19",
+          "caption": ""
+        },
+        "image20_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 20",
+          "caption": ""
+        },
+        "image21_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 21",
+          "caption": ""
+        },
+        "image22_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 22",
+          "caption": ""
+        },
+        "image23_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 23",
+          "caption": ""
+        },
+        "image24_dubai": {
+          "alt": "Vizuelizacija enterijera za Dubai, kadar 24",
+          "caption": ""
+        }
+      }
+    },
+    "los-angeles": {
+      "name": "Los Anđeles",
+      "country": "SAD",
+      "city": "Los Anđeles",
+      "summary": "Toplija strana arhitekture",
+      "description": "Los Anđeles: toplija strana arhitekture. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Kuća",
+      "imageAlt": "Vizuelizacija enterijera za Los Anđeles, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Los Anđeles, kadar 1",
+          "caption": ""
+        },
+        "image2_la": {
+          "alt": "Vizuelizacija enterijera za Los Anđeles, kadar 2",
+          "caption": ""
+        },
+        "image3_la": {
+          "alt": "Vizuelizacija enterijera za Los Anđeles, kadar 3",
+          "caption": ""
+        },
+        "image4_la": {
+          "alt": "Vizuelizacija enterijera za Los Anđeles, kadar 4",
+          "caption": ""
+        },
+        "image5_la": {
+          "alt": "Vizuelizacija enterijera za Los Anđeles, kadar 5",
+          "caption": ""
+        },
+        "image6_la": {
+          "alt": "Vizuelizacija enterijera za Los Anđeles, kadar 6",
+          "caption": ""
+        },
+        "image7_la": {
+          "alt": "Vizuelizacija enterijera za Los Anđeles, kadar 7",
+          "caption": ""
+        },
+        "image8_la": {
+          "alt": "Vizuelizacija enterijera za Los Anđeles, kadar 8",
+          "caption": ""
+        },
+        "image9_la": {
+          "alt": "Vizuelizacija enterijera za Los Anđeles, kadar 9",
+          "caption": ""
+        }
+      }
+    },
+    "smallHouse": {
+      "name": "Mala kuća",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Izražajni akcenti i smirene teksture",
+      "description": "Mala kuća: izražajni akcenti i smirene teksture. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Kuća",
+      "imageAlt": "Vizuelizacija enterijera za Mala kuća, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Mala kuća, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Mala kuća, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Mala kuća, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Mala kuća, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Mala kuća, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Mala kuća, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Mala kuća, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Mala kuća, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Mala kuća, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Mala kuća, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "apartmentForTwo": {
+      "name": "Stan za dvoje",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Svetao dom za dvoje",
+      "description": "Stan za dvoje: svetao dom za dvoje. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Stan za dvoje, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Stan za dvoje, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Stan za dvoje, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Stan za dvoje, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Stan za dvoje, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Stan za dvoje, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Stan za dvoje, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Stan za dvoje, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Stan za dvoje, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Stan za dvoje, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Stan za dvoje, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "downtownHouse": {
+      "name": "Gradska kuća",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Meki tonovi za gradski život",
+      "description": "Gradska kuća: meki tonovi za gradski život. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Kuća",
+      "imageAlt": "Vizuelizacija enterijera za Gradska kuća, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Gradska kuća, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Gradska kuća, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Gradska kuća, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Gradska kuća, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Gradska kuća, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Gradska kuća, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Gradska kuća, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Gradska kuća, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Gradska kuća, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Gradska kuća, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "countryHouse": {
+      "name": "Kuća van grada",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Otvoreni prostori i prirodna paleta",
+      "description": "Kuća van grada: otvoreni prostori i prirodna paleta. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Kuća",
+      "imageAlt": "Vizuelizacija enterijera za Kuća van grada, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Kuća van grada, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Kuća van grada, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Kuća van grada, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Kuća van grada, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Kuća van grada, kadar 5",
+          "caption": ""
+        }
+      }
+    },
+    "flat": {
+      "name": "Stan",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Kontrast, drvo i izražajni detalji",
+      "description": "Stan: kontrast, drvo i izražajni detalji. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Stan, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Stan, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Stan, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Stan, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Stan, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Stan, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Stan, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Stan, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Stan, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Stan, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Stan, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "homeWithCats": {
+      "name": "Dom sa mačkama",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Svetlost, zeleni tonovi i udobnost",
+      "description": "Dom sa mačkama: svetlost, zeleni tonovi i udobnost. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Dom sa mačkama, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Dom sa mačkama, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Dom sa mačkama, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Dom sa mačkama, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Dom sa mačkama, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Dom sa mačkama, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Dom sa mačkama, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Dom sa mačkama, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Dom sa mačkama, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Dom sa mačkama, kadar 9",
+          "caption": ""
+        }
+      }
+    },
+    "banya": {
+      "name": "Sauna kuća",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Drvo, voda i prostor za opuštanje",
+      "description": "Sauna kuća: drvo, voda i prostor za opuštanje. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Kuća",
+      "imageAlt": "Vizuelizacija enterijera za Sauna kuća, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Sauna kuća, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Sauna kuća, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Sauna kuća, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Sauna kuća, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Sauna kuća, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Sauna kuća, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Sauna kuća, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Sauna kuća, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Sauna kuća, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Sauna kuća, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "kidsRoom": {
+      "name": "Dečja soba",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Prostor za igru, učenje i odmor",
+      "description": "Dečja soba: prostor za igru, učenje i odmor. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Dečja soba, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Dečja soba, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Dečja soba, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Dečja soba, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Dečja soba, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Dečja soba, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Dečja soba, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Dečja soba, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Dečja soba, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Dečja soba, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Dečja soba, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "krylaty": {
+      "name": "Krilati",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Svetao enterijer sa dubokim zelenim akcentima",
+      "description": "Krilati: svetao enterijer sa dubokim zelenim akcentima. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Krilati, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Krilati, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Krilati, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Krilati, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Krilati, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Krilati, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Krilati, kadar 6",
+          "caption": ""
+        }
+      }
+    },
+    "magellanStreet": {
+      "name": "Magelanova ulica",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Tamni tonovi i tople teksture drveta",
+      "description": "Magelanova ulica: tamni tonovi i tople teksture drveta. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Magelanova ulica, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Magelanova ulica, kadar 1",
+          "caption": ""
+        },
+        "image1": {
+          "alt": "Vizuelizacija enterijera za Magelanova ulica, kadar 2",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Magelanova ulica, kadar 3",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Magelanova ulica, kadar 4",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Magelanova ulica, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Magelanova ulica, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Magelanova ulica, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Magelanova ulica, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Magelanova ulica, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Magelanova ulica, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "miamiStudio": {
+      "name": "Studio u Majamiju",
+      "country": "SAD",
+      "city": "Majami",
+      "summary": "Kompaktan prostor sa živim akcentima",
+      "description": "Studio u Majamiju: kompaktan prostor sa živim akcentima. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 1",
+          "caption": ""
+        },
+        "image1": {
+          "alt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 2",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 3",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 4",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 5",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 6",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 7",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Studio u Majamiju, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "miamiBath": {
+      "name": "Kupatilo u Majamiju",
+      "country": "SAD",
+      "city": "Majami",
+      "summary": "Geometrija, svetlost i raznolike obrade",
+      "description": "Kupatilo u Majamiju: geometrija, svetlost i raznolike obrade. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Kupatilo u Majamiju, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "moscowResident": {
+      "name": "Rezidencija u Moskvi",
+      "country": "Rusija",
+      "city": "Moskva",
+      "summary": "Svetla osnova i koloristički akcenti",
+      "description": "Rezidencija u Moskvi: svetla osnova i koloristički akcenti. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 1",
+          "caption": ""
+        },
+        "image1": {
+          "alt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 2",
+          "caption": ""
+        },
+        "image2_moscow_resident": {
+          "alt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 3",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 4",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 5",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Rezidencija u Moskvi, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "miamiOffice": {
+      "name": "Kancelarija u Majamiju",
+      "country": "SAD",
+      "city": "Majami",
+      "summary": "Radni prostor sa crvenim akcentima",
+      "description": "Kancelarija u Majamiju: radni prostor sa crvenim akcentima. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Kancelarija",
+      "imageAlt": "Vizuelizacija enterijera za Kancelarija u Majamiju, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Kancelarija u Majamiju, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Kancelarija u Majamiju, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Kancelarija u Majamiju, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Kancelarija u Majamiju, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Kancelarija u Majamiju, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Kancelarija u Majamiju, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Kancelarija u Majamiju, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Kancelarija u Majamiju, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Kancelarija u Majamiju, kadar 9",
+          "caption": ""
+        }
+      }
+    },
+    "riverPark": {
+      "name": "River Park",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Prirodni motivi i izražajne teksture",
+      "description": "River Park: prirodni motivi i izražajne teksture. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za River Park, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za River Park, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za River Park, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za River Park, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za River Park, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za River Park, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za River Park, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za River Park, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za River Park, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za River Park, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za River Park, kadar 10",
+          "caption": ""
+        }
+      }
+    },
+    "winterSummer": {
+      "name": "Zima / Leto",
+      "country": "Lokacija će biti precizirana",
+      "city": "—",
+      "summary": "Meka paleta i promenljiva raspoloženja",
+      "description": "Zima / Leto: meka paleta i promenljiva raspoloženja. Galerija objedinjuje vizuelizacije enterijera, kombinacije materijala i dizajnerske detalje.",
+      "story": "Ovo je uvodni tekst za priču o projektu. Ovde će biti opisan početni zahtev, razvoj koncepta i dizajnerske odluke. Potvrđeni detalji i lična priča dizajnerke biće dodati naknadno.",
+      "spaceType": "Stan",
+      "imageAlt": "Vizuelizacija enterijera za Zima / Leto, kadar 1",
+      "media": {
+        "cover": {
+          "alt": "Vizuelizacija enterijera za Zima / Leto, kadar 1",
+          "caption": ""
+        },
+        "image2": {
+          "alt": "Vizuelizacija enterijera za Zima / Leto, kadar 2",
+          "caption": ""
+        },
+        "image3": {
+          "alt": "Vizuelizacija enterijera za Zima / Leto, kadar 3",
+          "caption": ""
+        },
+        "image4": {
+          "alt": "Vizuelizacija enterijera za Zima / Leto, kadar 4",
+          "caption": ""
+        },
+        "image5": {
+          "alt": "Vizuelizacija enterijera za Zima / Leto, kadar 5",
+          "caption": ""
+        },
+        "image6": {
+          "alt": "Vizuelizacija enterijera za Zima / Leto, kadar 6",
+          "caption": ""
+        },
+        "image7": {
+          "alt": "Vizuelizacija enterijera za Zima / Leto, kadar 7",
+          "caption": ""
+        },
+        "image8": {
+          "alt": "Vizuelizacija enterijera za Zima / Leto, kadar 8",
+          "caption": ""
+        },
+        "image9": {
+          "alt": "Vizuelizacija enterijera za Zima / Leto, kadar 9",
+          "caption": ""
+        },
+        "image10": {
+          "alt": "Vizuelizacija enterijera za Zima / Leto, kadar 10",
+          "caption": ""
+        }
+      }
+    }
+  },
+  "projectCard": {
+    "openProject": "Otvori projekat {name}",
+    "viewStory": "Pogledaj priču",
+    "detailsSoon": "Priča projekta uskoro"
+  },
+  "favoriteProject": {
+    "add": "Dodaj u omiljene: {name}",
+    "unavailable": "Omiljeni projekti biće dostupni nakon pokretanja korisničkih naloga"
+  },
+  "breadcrumbs": {
+    "label": "Putanja navigacije",
+    "home": "Početna",
+    "interior": "Dizajn enterijera",
+    "gallery": "Galerija",
+    "articles": "Članci",
+    "showroom": "3D showroom"
+  },
+  "interiorHero": {
+    "metaTitle": "Irina Verbitsky — Dizajn enterijera",
+    "metaDescription": "Individualni enterijeri u kojima se lepota prirode susreće sa vašom ličnošću i načinom života.",
+    "imageAlt": "Biofilni enterijer sa kamenom, drvetom i večernjim svetlom",
+    "eyebrow": "PRIRODA. ARHITEKTURA. VI.",
+    "title": "Prostor u kojem<br></br>želite da<br></br><accent>ŽIVITE.</accent>",
+    "description": "Individualni enterijeri u kojima<br></br> se lepota prirode susreće sa vašim<br></br> karakterom i načinom života.",
+    "signature": "IRINA VERBITSKY / DIZAJNER ENTERIJERA",
+    "note": "ŽIV PROSTOR.<br></br>VAŠA NOVA PRIČA.",
+    "actions": {
+      "projects": {
+        "caption": "INSPIRIŠITE SE",
+        "label": "Pogledajte projekte"
+      },
+      "services": {
+        "caption": "STVORITE SVOJE",
+        "label": "Poručite enterijer"
+      },
+      "showroom": {
+        "caption": "DOŽIVITE IDEJU",
+        "label": "Otvorite 3D showroom"
+      }
+    }
+  },
+  "siteHeader": {
+    "interior": "Enterijeri",
+    "directions": "Pravci",
+    "about": "O Irini",
+    "contact": "Kontakt",
+    "write": "Pišite nam",
+    "brandLabel": "Irina Verbitsky — početna",
+    "brandName": "IRINA VERBITSKY",
+    "brandCaption": "INTERIOR DESIGN",
+    "mainNavigation": "Glavna navigacija",
+    "mobileNavigation": "Mobilna navigacija",
+    "openMenu": "Otvori meni",
+    "closeMenu": "Zatvori meni",
+    "home": "Početna",
+    "gallery": "Galerija",
+    "services": "Usluge",
+    "articles": "Članci",
+    "showroom": "3D showroom",
+    "profile": "Profil",
+    "profileUnavailable": "Lični profil još nije dostupan",
+    "languageLabel": "Izaberite jezik. Trenutni jezik: {locale}",
+    "languageOptions": "Jezici sajta",
+    "comingSoon": "Odeljak je u pripremi",
+    "backHome": "Nazad na početnu"
+  },
+  "errorPages": {
+    "notFound": {
+      "eyebrow": "404",
+      "title": "Stranica nije pronađena",
+      "description": "Link je možda promenjen ili ova stranica ne postoji. Vratite se na početnu ili pogledajte galeriju projekata.",
+      "home": "Nazad na početnu",
+      "gallery": "Galerija projekata"
+    },
+    "runtime": {
+      "eyebrow": "PRIVREMENI PROBLEM",
+      "title": "Nešto je pošlo naopako",
+      "description": "Trenutno nismo mogli da učitamo ovu stranicu. Pokušajte da je osvežite ili se vratite na početnu.",
+      "retry": "Pokušaj ponovo",
+      "home": "Nazad na početnu"
+    }
+  }
+}
