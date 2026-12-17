@@ -2,7 +2,7 @@ import {readProjectSections, editProjectSections} from '@/app/[locale]/entities/
 import {ProjectInputError} from '@/app/[locale]/entities/project/model/projectInputError';
 import {checkAdminAccess} from '@/app/[locale]/shared/lib/api/adminAccess';
 import {readJson} from '@/app/[locale]/shared/lib/api/readJson';
-import {revalidateTag} from 'next/cache';
+import {revalidatePath, revalidateTag} from 'next/cache';
 
 export const runtime = 'nodejs';
 type Context = {params: Promise<{id: string}>};
@@ -33,6 +33,8 @@ export async function PATCH(request: Request, {params}: Context) {
     if ('error' in result) return json({error: result.error}, result.status);
     revalidateTag('project-images', {expire: 0});
     revalidateTag('projects', {expire: 0});
+    revalidatePath('/[locale]/interior', 'page');
+    revalidatePath('/[locale]/gallery/[slug]', 'page');
     return json(result.project);
   } catch (error: unknown) {
     if (error instanceof ProjectInputError) return json({error: 'INVALID_PROJECT_INPUT', field: error.field}, 400);

@@ -39,16 +39,25 @@
     border-left: 0;
   }
 
-  &:hover,
   &:focus-within {
     border-color: var(--color-accent-muted);
     background-color: var(--color-hover);
-    transform: translateY(-.25rem);
   }
 
-  &:hover .arrow,
   &:focus-within .arrow {
     transform: translate(.25rem, -.25rem);
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      border-color: var(--color-accent-muted);
+      background-color: var(--color-hover);
+      transform: translateY(-.25rem);
+    }
+
+    &:hover .arrow {
+      transform: translate(.25rem, -.25rem);
+    }
   }
 }
 
@@ -73,9 +82,14 @@
     pointer-events: none;
   }
 
-  &:hover .image,
   &:focus-visible .image {
     transform: scale(1.045);
+  }
+
+  @media (hover: hover) {
+    &:hover .image {
+      transform: scale(1.045);
+    }
   }
 }
 

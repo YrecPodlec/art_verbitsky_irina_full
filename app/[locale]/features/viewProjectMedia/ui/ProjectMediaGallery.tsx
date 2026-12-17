@@ -22,7 +22,7 @@ export function ProjectMediaGallery({images, copy, title, layout = 'grid'}: Prop
     <div className={layout === 'masonry' ? styles.masonry : styles.grid} data-layout={layout} role="group" aria-label={title}>
       {images.map((image, index) => <figure className={styles.figure} key={image.id}>
         <button type="button" className={styles.open} data-protected-image="true" onClick={() => open(index)} aria-label={`${copy.open}: ${image.alt}`} aria-haspopup="dialog">
-          <Image src={image.url} alt={image.alt} width={image.width} height={image.height} sizes={galleryImageSizes(layout, index)} quality={90} draggable={false} className={styles.image} />
+          <Image src={image.url} alt={image.alt} width={image.width} height={image.height} sizes={galleryImageSizes(layout, index)} quality={index === 0 ? 90 : 80} draggable={false} className={styles.image} />
           <span className={styles.overlay} aria-hidden="true">
             <span className={styles.number}>{String(index + 1).padStart(2, '0')}</span>
             <span className={styles.imageTitle}>{image.caption || image.alt}</span>

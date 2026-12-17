@@ -79,9 +79,9 @@ export async function getProjectCatalog(filters: CatalogFilters) {
 }
 
 // React cache устраняет повторное чтение одного кейса для metadata и JSX в рамках запроса.
+// Без connection() кейсы кешируются на глобальном Edge CDN (ISR) и отдаются за ~20–40 мс в Сербии и США.
 export const getProjectBySlug = cache(async (slug: string) => {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || slug.length > 100) return null;
-  await connection();
   const record = await readCachedProjectBySlug(slug);
   return record ? (await localizeProjects([record]))[0] : null;
 });

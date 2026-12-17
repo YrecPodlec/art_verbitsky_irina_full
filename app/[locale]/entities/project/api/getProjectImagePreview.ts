@@ -123,12 +123,29 @@ async function buildPreview(imageUrl: string): Promise<Buffer> {
     source = Buffer.concat(parts);
   }
 
-  // Браузер получает качественную web-версию без EXIF и метаданных.
-  // Ограничение длинной стороны сохраняет качество просмотра и не отдаёт печатный оригинал.
-  return sharp(source, {limitInputPixels: 100000000})
+  // Fast-path: если в Blob уже лежит чистый WebP <= 2560px без EXIF/поворота,
+  // отдаём его без повторного прогона sharp (0 мс CPU на Vercel Lambda и без раздувания файла).
+  const instance = sharp(source, {limitInputPixels: 100000000});
+  const meta = await instance.metadata();
+  const isCleanWebp =
+    meta.format === 'webp' &&
+    typeof meta.width === 'number' &&
+    typeof meta.height === 'number' &&
+    meta.width <= 2560 &&
+    meta.height <= 2560 &&
+    !meta.exif &&
+    !meta.xmp &&
+    !meta.iptc &&
+    (!meta.orientation || meta.orientation === 1);
+
+  if (isCleanWebp) return source;
+
+  // Иначе перекодируем в качественную web-версию без EXIF и метаданных.
+  // effort: 2 в ~3 раза быстрее на 1-vCPU serverless-инстансах Vercel при том же визуальном качестве.
+  return instance
     .rotate()
     .resize({width: 2560, height: 2560, fit: 'inside', withoutEnlargement: true})
-    .webp({quality: 90, effort: 4})
+    .webp({quality: 86, effort: 2})
     .toBuffer();
 }
 

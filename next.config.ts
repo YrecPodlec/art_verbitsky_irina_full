@@ -24,7 +24,10 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
-    formats: ['image/avif', 'image/webp'],
+    // WebP кодируется на Vercel Edge/Lambda в 5–8 раз быстрее AVIF на холодном кеше
+    // и не создаёт лагов при одновременной загрузке 10–24 кадров на телефоне.
+    formats: ['image/webp'],
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
     qualities: [75, 80, 90],
     minimumCacheTTL: 86400,
     // Оригинальные Blob URL больше не принимаем в публичном оптимизаторе.

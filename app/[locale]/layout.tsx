@@ -12,7 +12,7 @@ import {FixedHeaderShell} from '@/app/[locale]/shared/UI/fixedHeaderShell/FixedH
 import {ImageInteractionGuard} from '@/app/[locale]/shared/UI/imageInteractionGuard/ImageInteractionGuard';
 
 const interiorMain = localFont({
-  src: './fonts/interior/voguersansfree.ttf',
+  src: './fonts/interior/voguersansfree.woff2',
   weight: '400',
   style: 'normal',
   display: 'swap',
@@ -21,7 +21,7 @@ const interiorMain = localFont({
 });
 
 const interiorSecond = localFont({
-  src: './fonts/interior/fractal.otf',
+  src: './fonts/interior/fractal.woff2',
   weight: '400',
   style: 'normal',
   display: 'swap',
@@ -73,7 +73,7 @@ export default async function RootLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={`${interiorMain.variable} ${interiorSecond.variable}`}>
+    <html lang={locale} data-scroll-behavior="smooth" className={`${interiorMain.variable} ${interiorSecond.variable}`}>
       <body>
         <a href="#main" className="skipLink">{messages.home.skip}</a>
         <ImageInteractionGuard />

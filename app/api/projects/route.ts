@@ -1,4 +1,4 @@
-import {revalidateTag} from 'next/cache';
+import {revalidatePath, revalidateTag} from 'next/cache';
 import {getProjectRecords} from '@/app/[locale]/entities/project/api/getProjectRecords';
 import {createProject} from '@/app/[locale]/entities/project/api/createProject';
 import {ProjectInputError} from '@/app/[locale]/entities/project/model/parseProjectInput';
@@ -44,6 +44,9 @@ export async function POST(request: Request) {
   try {
     const project = await createProject(await readJson(request));
     revalidateTag('projects', {expire: 0});
+    revalidatePath('/[locale]/interior', 'page');
+    revalidatePath('/[locale]/gallery', 'page');
+    revalidatePath('/[locale]/gallery/[slug]', 'page');
     return json(project, 201);
   } catch (error: unknown) {
     if (error instanceof ProjectInputError) return json({error: 'INVALID_PROJECT_INPUT', field: error.field}, 400);

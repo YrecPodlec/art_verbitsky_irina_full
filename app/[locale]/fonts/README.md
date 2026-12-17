@@ -1,12 +1,12 @@
 # Подключённые шрифты
 
-В `interior/` лежат файлы, которые использует `@font-face`
-в [globals.css](../globals.css).
+В `interior/` лежат шрифты, которые подключает `next/font/local`
+в [layout.tsx](../layout.tsx) и прокидывает в CSS-переменные [globals.css](../globals.css).
 
-| Файл | Семейство | Переменная |
+| Файл | Переменная next/font | CSS-переменная |
 | --- | --- | --- |
-| `interior/voguersansfree.ttf` | `InteriorMain` | `--font-display` |
-| `interior/fractal.otf` | `InteriorSecond` | `--font-body` |
+| `interior/voguersansfree.woff2` | `--font-interior-main` | `--font-display` |
+| `interior/fractal.woff2` | `--font-interior-second` | `--font-body` |
 
 Для замены общего шрифта обнови файл/путь и соответствующий `@font-face`.
 Для смены шрифта одного компонента меняй его `font-family` или `font`

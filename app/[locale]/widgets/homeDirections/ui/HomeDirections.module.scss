@@ -8,4 +8,4 @@
 .scroll::-webkit-scrollbar-track { background: #1d3027; }
 .scroll::-webkit-scrollbar-thumb { background: var(--color-accent-soft); border-radius: .5rem; }
 .list { display: flex; flex-direction: column; gap: 1.5rem; padding: .25rem; }
-@media (max-width: 60rem) { .panel { position: static; } .scroll { block-size: min(44rem, 80svh); min-block-size: 24rem; overscroll-behavior-y: auto; } }
+@media (max-width: 60rem) { .panel { position: static; } .hint { display: none; } .scroll { block-size: auto; min-block-size: 0; overflow-y: visible; overscroll-behavior-y: auto; padding-right: 0; } }

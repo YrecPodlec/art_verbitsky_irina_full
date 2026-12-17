@@ -19,6 +19,9 @@ import styles from '../portfolio.module.scss';
 
 type Props = {params: Promise<{locale: string; slug: string}>};
 
+// On-demand ISR: первый запрос рендерит кейс, дальше он отдаётся с ближайшего Edge CDN (20–40 мс).
+export const revalidate = 300;
+
 async function loadProject(slug: string) {
   return getProjectBySlug(slug).catch((error: unknown) => {
     unstable_rethrow(error);

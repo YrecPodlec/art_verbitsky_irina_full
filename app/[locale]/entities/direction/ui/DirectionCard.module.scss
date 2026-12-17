@@ -14,9 +14,14 @@
 .roundArrow svg { width: 1.5rem; height: 1.5rem; transition: transform var(--motion-standard) var(--motion-ease); }
 .action { margin-top: 1.5rem; padding-top: 1rem; border-top: .0625rem solid #f4f1e840; font-size: 1rem; line-height: 1.6; }
 .note { padding: .75rem .5rem 0; color: var(--color-text-secondary); font-size: .75rem; line-height: 1.8; }
-.link:hover .image, .link:focus-visible .image { transform: scale(1.035); }
-.link:hover .roundArrow, .link:focus-visible .roundArrow { background: #296d484d; }
-.link:hover .roundArrow svg, .link:focus-visible .roundArrow svg { transform: translate(.25rem, -.25rem); }
+.link:focus-visible .image { transform: scale(1.035); }
+.link:focus-visible .roundArrow { background: #296d484d; }
+.link:focus-visible .roundArrow svg { transform: translate(.25rem, -.25rem); }
+@media (hover: hover) {
+  .link:hover .image { transform: scale(1.035); }
+  .link:hover .roundArrow { background: #296d484d; }
+  .link:hover .roundArrow svg { transform: translate(.25rem, -.25rem); }
+}
 @media (max-width: 75rem) { .link { padding: 1.5rem; } .top > span:last-child { display: none; } }
 @media (max-width: 40rem) { .link { min-height: 25rem; padding: 1.5rem; } .bottom { gap: 1rem; margin-top: 4rem; } .roundArrow { width: 3rem; height: 3rem; } }
 @media (max-width: 23rem) { .link { padding: 1rem; } .bottom { gap: .75rem; } .roundArrow { width: 2.5rem; height: 2.5rem; } }

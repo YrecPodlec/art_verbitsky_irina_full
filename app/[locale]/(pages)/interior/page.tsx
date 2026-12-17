@@ -21,6 +21,10 @@ type InteriorPageProps = {
   params: Promise<{locale: string}>;
 };
 
+// ISR: Vercel кеширует готовую страницу на глобальном Edge CDN (Сербия, Европа, США) на 5 минут
+// и сбрасывает кеш сразу при создании/изменении проекта в админке.
+export const revalidate = 300;
+
 // Заголовок и описание страницы локализуются на сервере, как и её содержимое.
 export async function generateMetadata({params}: InteriorPageProps): Promise<Metadata> {
   const {locale} = await params;

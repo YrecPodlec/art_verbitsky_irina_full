@@ -11,7 +11,7 @@ export async function DirectionCard({direction, index}: {direction: Direction; i
   const t = await getTranslations('home.directions.items');
   const key = direction.contentKey;
   return <article className={styles.card} data-direction-id={direction.id}>
-    <Link className={styles.link} href={direction.href} prefetch={false} aria-label={`${t(`${key}.title`)} — ${t(`${key}.action`)}`}>
+    <Link className={styles.link} href={direction.href} aria-label={`${t(`${key}.title`)} — ${t(`${key}.action`)}`}>
       <Image className={styles.image} src={direction.image} alt={t(`${key}.imageAlt`)} fill
         sizes="(max-width: 60rem) 90vw, 50vw" quality={90} preload={index === 0} />
       <div className={styles.shade} aria-hidden="true" />
